@@ -1,6 +1,6 @@
 # Implementación de un Boost/Buck Converter en FPGAs utilizando herramientas de MATLAB/Simulink para la plataforma BRAIn
 
-*Cristian Andrés González Bustos*\
+*Cristian Andrés González Bustos*<br/>
 *Universidad Técnica Federico Santa María*
 
 # Tabla de contenidos
@@ -43,7 +43,7 @@ El siguiente diagrama muestra el sistema BRAIn. La FPGA presente en la tarjeta, 
 
 ### Circuitos Buck/Boost Converter
 
-Estos serán los sistemas de electrónica de potencia cuya implementación será detallada en este documento.\
+Estos serán los sistemas de electrónica de potencia cuya implementación será detallada en este documento.<br/>
 \**detalles de los circuitos y lo que hacen ig*\*
 
 ![Boost y buck converter](img/image-1.png)
@@ -74,7 +74,7 @@ El proceso es prácticamente idéntico para tanto el boost como el buck converte
 
 > **Antes de comenzar:**
 > 
-> - Cabe señalar que las herramientas con las que se trabajará puede que arrojen errores por rutas muy largas.\
+> - Cabe señalar que las herramientas con las que se trabajará puede que arrojen errores por rutas muy largas.<br/>
 > Considere trabajar en la ruta más corta posible antes de empezar. Es recomendable crear una carpeta de trabajo en el directorio `C:\`, como por ejemplo, `C:\BRAIn`.
 >
 > - Es importante trabajar al menos en la versión **R2024a Update 4 de MATLAB** para que las herramientas funcionen correctamente.
