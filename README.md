@@ -86,7 +86,7 @@ A continuación se listan las secciones del documento:
 ### 1. [Diseño de sistema en Simscape](1-diseno.md)
 ### 2. [Conversión de sistema con *Simscape Workflow Advisor*](2-sschdl.md)
 ### 3. [Consideraciones de modelo Simulink](3-simulink.md)
-> #### 3.b [Análisis de camino crítico y timing](3-simulink.md#análisis-de-camino-crítico-y-timing)
+> #### 3.b [Análisis de camino crítico y timing](3-simulink.md#markdown-header-analisis-de-camino-critico-y-timing)
 ### 4. [Generación de código HDL con *HDL Coder*](4-hdlcoder.md)
 ### 5. [Generación de modelo de verificación](5-hdlverifier.md)
 ### 6. [Integración a BRAIn](6-brain.md)
