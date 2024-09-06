@@ -52,7 +52,7 @@ Cada registro es de 16 bits de largo, y tiene una dirección hexadecimal en memo
 
 ### * Mediante herramienta Python:
 
-Descargar el programa Python desde el siguiente enlace: [**link**](hola)\
+Descargar el programa Python desde el siguiente enlace: [**link**](hola)<br/>
 Requiere Python 3 instalado en la máquina del usuario.
 
 ### * Proceso manual:
@@ -71,7 +71,7 @@ Los reportes post-implementación de Vivado muestran la utilización de recursos
 
 Si las optimizaciones de timing y camino crítico se realizaron correctamente anteriormente, se debería ver algo similar a lo anterior en el reporte de timing, donde no se observan problemas.
 
-> Para más detalles sobre cómo flashear la BRAIn con el nuevo bitstream, referirse al siguiente enlace:\
+> Para más detalles sobre cómo flashear la BRAIn con el nuevo bitstream, referirse al siguiente enlace:<br/>
 > [**Flasheo de memoria de FPGA de BRAIn**](anexo/flasheo.md)
 
 ---

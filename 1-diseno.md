@@ -64,10 +64,10 @@ Ejecutando nuevamente la simulación:
 
 ![Simulación del boost converter completo](img/1-sim2.png)
 
-> **Nota 1:**\
+> **Nota 1:**<br/>
 > En la generación de código, los puertos de entrada y salida al sistema tendrán el mismo nombre que los bloques PS<->Simulink en el circuito de Simscape, por lo que se recomienda renombrar estas instancias con nombres descriptivos como se hizo en el diagrama anterior.
 > 
-> **Nota 2:**\
+> **Nota 2:**<br/>
 > Para señales periódicas como lo es el tren de pulsos que controla el switch, es necesario insertar el bloque "Rate Transition" para evitar problemas de compatibilidad por trabajar con señales operando en distintos modos (en este caso, modo "contínuo"). El bloque debería colocarse de la siguiente manera:\
 > ![Bloque Rate Transition](img/1-rate.png)
 > 
@@ -83,11 +83,11 @@ Como se mencionó anteriormente, el bloque de Solver Configuration es necesario 
 
 Las configuraciones de interés para efectos de generación de código HDL son:
 
-- **Use local solver:**\
-  Este es el más relevante, ya que permite configurar la frecuencia de muestreo del sistema en tiempo real. El tipo de solver ("Solver type") debe ser "Backwards Euler" o "Trapezoidal Rule", ya que solo estos permiten trabajar con punto fijo (discutido en la [sección 2](2-sschdl.md#consideración-importante-2)) [\[ref\]](https://la.mathworks.com/help/hdlcoder/ug/simscape-hdl-workflow-advisor-tips-and-guidelines.html). La mayoría de los casos, Backwards Euler es suficiente.\
+- **Use local solver:**<br/>
+  Este es el más relevante, ya que permite configurar la frecuencia de muestreo del sistema en tiempo real. El tipo de solver ("Solver type") debe ser "Backwards Euler" o "Trapezoidal Rule", ya que solo estos permiten trabajar con punto fijo (discutido en la [sección 2](2-sschdl.md#consideración-importante-2)) [\[ref\]](https://la.mathworks.com/help/hdlcoder/ug/simscape-hdl-workflow-advisor-tips-and-guidelines.html). La mayoría de los casos, Backwards Euler es suficiente.<br/>
   En el caso del boost converter, se usará una frecuencia de muestreo de **1 MHz**, lo cual corresponde a un periodo de 1 $\mu\text{s}$.
 
-- **Use fixed-cost runtime consistency iterations:**\
+- **Use fixed-cost runtime consistency iterations:**<br/>
   Al hacer click sobre la flecha a la izquierda de esta opción una vez habilitada, nos permite escoger la cantidad de iteraciones no lineares ("nonlinear iterations"). Este valor depende de la cantidad de estados del circuito, y suele tener un valor por defecto. Para el boost converter se configura en 3, pero como se verá más adelante, este número puede ser menor si es que la herramienta detecta que menos iteraciones son necesarias (lo cual implica menor uso de recursos de hardware). Por ahora, solo es importante que la opción "Use fixed-cost runtime consistency iterations" esté activada.
 
 Se puede volver a ejecutar la simulación para asegurarse de que el comportamiento del sistema no haya cambiado. La configuración final del solver se ve así:

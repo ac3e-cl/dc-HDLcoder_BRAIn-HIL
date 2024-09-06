@@ -94,7 +94,7 @@ Para el caso del boost converter, así se verá el proyecto completo para la sim
 - Como se definió que la escala temporal es "1 segundo en Simulink = 10 ns en HDL", todos los bloques de señales de entrada están configurados a trabajar basado en *samples* (muestras) en lugar de tiempo continuo, y con un Sample Time de **1**.
 - Considerando que la señal de conmutación del switch fue diseñada para operar a un periodo de 20 $\mu\text{s}$, y considerando que la FPGA opera a un periodo de 10 ns, se tiene finalmente que, en cantidad de muestras, el periodo de la señal de pulso de Simulink es de 20 $\mu\text{s}$/10 ns = **2000 muestras**.
 - Siguiendo con lo anterior, la señal de conmutación tiene un ciclo de trabajo del 50%, por lo que el bloque de pulsos tiene un ancho de pulso de **1000 muestras**.
-- Todos los bloques de entrada deben tener un bloque de conversión de tipo de dato al tipo de dato de punto fijo que le corresponda. Revisar [sección 4](4-hdlcoder.md).\
+- Todos los bloques de entrada deben tener un bloque de conversión de tipo de dato al tipo de dato de punto fijo que le corresponda. Revisar [sección 4](4-hdlcoder.md).<br/>
 El bloque conectado a `clk_enable` debe ser configurado como tipo de dato "boolean" al hacerle doble click e ir a la pestaña "Signal Attributes".
 - Todas las señales que se quieran observar se deben convertir a tipo de dato *double*.
 - El tiempo de simulación que se usó anteriormente fue de 2 ms. Como ahora se está trabajando en muestras, 2 ms contra el reloj de la FPGA de 10 ns corresponde a un tiempo de simulación de 2 ms/10 ns = **200000 segundos**.

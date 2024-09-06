@@ -61,7 +61,7 @@ Puerto | Tipo | Registro | Nombre
 `clk_enable` | Escritura (W) | `0x0414` | boost_enable_reg
 `ce_out` | Lectura (R) | `0x0416` | boost_done_reg
 
-> **Observación**\
+> **Observación**<br/>
 > Solo se utiliza 1 bit de los 16 de cada registro, típicamente el bit 0 (aunque en estricto rigor podría ser cualquiera). Esto en SystemVerilog se denota como `boost_enable_reg[0]`, lo cual se verá en un paso siguiente.
 
 ## 4. Modificación de registros de BRAIn

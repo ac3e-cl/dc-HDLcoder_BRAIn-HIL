@@ -34,7 +34,7 @@ SSC-HDL se asegura de que la configuración del *solver* del sistema Simscape (r
 
 Es posible que al ejecutar este paso, se obtenga el siguiente mensaje de advertencia:
 
-> ***Warning***\
+> ***Warning***<br/>
 > *To use equations optimized for FPGA HIL, in the Configuration Parameters dialog box, navigate to the Hardware Implementation pane and set the 'Device vendor' to 'ASIC/FPGA'. **Click here to use FPGA HIL optimized equations**.*
 
 Al hacer click sobre el texto y ejecutar nuevamente el paso, la advertencia debería desaparecer, ya que SSC-HDL se encargará de cambiar la configuración relevante. Esto no debería afectar en el comportamiento del sistema.
@@ -55,7 +55,7 @@ Este paso es más bien "caja negra", y no es necesario entender qué hace intern
 
 Como se mencionó en la sección 1 (Diseño de sistema en Simscape), es posible que el sistema requiera menos iteraciones de las que uno configura en el bloque *solver configuration*, y se llegaría a tener la siguiente advertencia:
 
-> ***Warning***\
+> ***Warning***<br/>
 > The Nonlinear iterations parameter value 'x' is greater than the minimum number of iterations for convergence. To help the simulation run with a higher sampling rate, in the Solver Configuration block, set Nonlinear iterations to 'y'.
 
 donde `x` e `y` son números determinados por SSC-HDL. Al realizar el cambio correspondiente en el *solver configuration*, la advertencia debería desaparecer.
@@ -106,7 +106,7 @@ Se sugiere que no se llegue a usar una resolución mayor a 32-bits, ya que el us
 
 Es posible que al diseñar el modelo de Simscape manualmente y ejecutar todo el workflow descrito anteriormente, se obtenga el siguiente mensaje de advertencia:
 
-> ***Warning***\
+> ***Warning***<br/>
 > Run hdlsetup on the model 'nombre_modelo' to modify configuration parameter values recommended for HDL code generation and rerun the workflow. Generated implementation model 'gmStateSpaceHDL_nombre_modelo_fixpt' with the 'HDL settings'. The HDL Algorithm requires latency. Each output port experiences 1 additional delay.
 
 Si bien es posible generar código HDL a partir del modelo que genera (archivo `gmStateSpaceHDL_nombre_modelo_fixpt.slx`), experimentalmente se ha determinado que este modelo suele ser muy defectuoso en cuanto a uso de recursos o incluso comportamiento, por lo que ***se sugiere fuertemente*** no ignorar esta advertencia.
@@ -131,7 +131,7 @@ El archivo queda guardado en la ruta `\sschdl\nombre_modelo\gmStateSpaceHDL_nomb
 
 El modelo de implementación encapsula el sistema Simscape de modo que los bloques PS<->Simulink se vuelven sus puertos de entrada y salida. Ya que mantiene el bloque de Scope del sistema original, se puede volver a ejecutar la simulación para corroborar que el comportamiento del sistema no ha cambiado.
 
-![Modelo de implementación](img/2-imp-model.png)\
+![Modelo de implementación](img/2-imp-model.png)<br/>
 ![Simulación md. de imp.](img/2-sim-32.png)
 
 ---

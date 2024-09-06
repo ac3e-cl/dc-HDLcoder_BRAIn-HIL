@@ -1,13 +1,13 @@
 # Parte 3: Consideraciones de modelo Simulink
 
-> **Nota:**\
+> **Nota:**<br/>
 > Para esta sección, es importante tener el modelo de implementación abierto (es decir, el archivo Simulink cargado), sino varias funciones realizadas por consola no funcionarán.
 
 Una vez que SSC-HDL haya generado correctamente el modelo de implementación y se haya verificado que el comportamiento del sistema sigue siendo el esperado, se puede proceder a usar HDL Coder para generar el código HDL. Para esto, se debe realizar:
 
-- **Ajustes de configuraciones en el archivo del sistema Simulink:**\
+- **Ajustes de configuraciones en el archivo del sistema Simulink:**<br/>
   Configuraciones como la frecuencia de reloj de la plataforma objetivo y el lenguaje HDL que se usará para el código generado.
-- **Análisis de camino crítico y timing:**\
+- **Análisis de camino crítico y timing:**<br/>
   HDL Coder provee una forma de estimar el camino crítico y detectar si hay problemas de timing. Si el sistema que se desea implementar resulta ser relativamente complejo, es posible que existan casos donde no se cumplan restricciones de timing, causando que el modelo falle.
 
 Recordar que el archivo del modelo de implementación quedará en la ruta `\sschdl\nombre_modelo\gmStateSpaceHDL_nombre_modelo_fixpt.slx` (reemplazando `nombre_modelo` con el nombre colocado por el usuario). Por facilidad de trabajo, se recomienda mover este archivo a la carpeta principal y luego renombrarlo; para efectos del ejemplo, el nuevo nombre del archivo será `nombre_modelo_HDL.slx`.
@@ -46,20 +46,20 @@ module Boost_Converter          /* nombre CORRECTO */
 
 Si se accede a las configuraciones de HDL Coder (en `HDL Code > Prepare > Settings`) se puede configurar el lenguaje HDL de salida, el *workflow*, y la frecuencia de reloj de la FPGA objetivo.
 
-![Configuración lenguaje HDL](img/3-language.png)\
+![Configuración lenguaje HDL](img/3-language.png)<br/>
 ![Configuración frecuencia de reloj](img/3-clock.png)
 
-- **Lenguaje HDL:**\
+- **Lenguaje HDL:**<br/>
   Configurado en nuestro caso para **SystemVerilog**, aunque en estricto rigor el lenguaje de elección no es importante, ya que Vivado soporta Verilog, SystemVerilog y VHDL.
-- ***Workflow***:\
+- ***Workflow***:<br/>
   Permite escoger el propósito de la generación de código, y las opciones disponibles son *Generic ASIC/FPGA*, *FPGA-in-the-loop*, *Simulink Real-Time FPGA I/O*, y *IP Core Generation*. Ya que se planea insertar el módulo en BRAIn como parte de su *top module*, nos interesa la generación de código genérico (primera opción) o la generación de un núcleo IP (última opción). Para el ejemplo, se selecciona *Generic ASIC/FPGA*.
     - Si se selecciona *IP Core Generation*, la opción "Target Platform" debe estar en "Generic Xilinx Platform" como se muestra en la imagen, para poder así seleccionar la FPGA que se usa en BRAIn (la Artix7 XC7A35T, paquete `xc7a35tfgg484-2`).
-- **Frecuencia Objetivo:**\
+- **Frecuencia Objetivo:**<br/>
   La FPGA de la BRAIn trabaja con un reloj de **100 MHz**.
 
 Si se aplicaron correctamente las configuraciones del dispositivo FPGA al ejecutar SSC-HDL, entonces bajo "Tool and Device Settings" deberían estar automáticamente seteadas las partes correctas, como se ve en la imagen.
 
-> **Nota:**\
+> **Nota:**<br/>
 > Si no se encuentra la opción "Xilinx Vivado" en la lista para la opción "Synthesis Tool", se debe buscar en la carpeta de instalación de Xilinx Vivado la carpeta `bin` y el archivo `vivado.bat`. Normalmente la ruta completa es: `C:\Xilinx\Vivado\2023.2\bin\vivado.bat`.
 > 
 > Si no se puede seleccionar por tener una versión más reciente que la oficialmente soportada (Vivado 2023.1 es la versión más reciente que soporta oficialmente HDL Coder), entonces se puede utilizar el siguiente comando por consola en MATLAB:
@@ -105,7 +105,8 @@ Si se hace click sobre `hdlsrc\nombre_modelo_HDL\criticalPathEstimated.m`, se ab
 
 Como se observa en la imagen anterior, en el caso del boost converter que se ha diseñado, el camino crítico detectado demora 27.07 nanosegundos en ejecutarse; esto es un problema, ya que el reloj de la FPGA de BRAIn es de 100 MHz, lo que equivale a un periodo de reloj de 10 nanosegundos. Esta configuración generará problemas de timing por *slack* negativo, y el módulo funcionará de manera impredecible.
 
-> Para ver cómo arreglar los problemas de timing y camino crítico, referirse al siguiente enlace: [\<llenar aquí\>](anexo/timing.md)
+> Para ver cómo arreglar los problemas de timing y camino crítico, referirse al siguiente enlace:<br/>
+> [**Optimizaciones de timing mediante pipelining**](anexo/timing.md)
 
 El buck converter no presenta problemas de timing si se procede como se ha explicado hasta ahora, por lo que se puede proceder normalmente.
 
