@@ -111,6 +111,6 @@ Se puede observar que el código HDL funciona correctamente, este comportamiento
 
 
 ---
-- [Volver a página principal](readme.md)
+- [Volver a página principal](README.md)
 - [Parte 4: Generación de código HDL con *HDL Coder*](4-hdlcoder.md)
 - [Parte 6: Integración a BRAIn](6-brain.md)

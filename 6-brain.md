@@ -75,5 +75,5 @@ Si las optimizaciones de timing y camino crítico se realizaron correctamente an
 > [**Flasheo de memoria de FPGA de BRAIn**](anexo/flasheo.md)
 
 ---
-- [Volver a página principal](readme.md)
+- [Volver a página principal](README.md)
 - [Parte 5: Generación de modelo de verificación](5-hdlverifier.md)

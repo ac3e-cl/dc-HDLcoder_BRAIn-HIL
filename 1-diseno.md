@@ -95,5 +95,5 @@ Se puede volver a ejecutar la simulación para asegurarse de que el comportamien
 ![Configuración final del solver](img/1-solver-f.png)
 
 ---
-- [Volver a página principal](readme.md)
+- [Volver a página principal](README.md)
 - [Parte 2: Conversión de sistema con *Simscape Workflow Advisor*](2-sschdl.md)

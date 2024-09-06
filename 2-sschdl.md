@@ -135,6 +135,6 @@ El modelo de implementación encapsula el sistema Simscape de modo que los bloqu
 ![Simulación md. de imp.](img/2-sim-32.png)
 
 ---
-- [Volver a página principal](readme.md)
+- [Volver a página principal](README.md)
 - [Parte 1: Diseño de sistema en Simscape](1-diseno.md)
 - [Parte 3: Consideraciones de modelo Simulink](3-simulink.md)

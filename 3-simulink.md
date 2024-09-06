@@ -120,6 +120,6 @@ hdlset_param('nombre_modelo','GenerateHDLCode','on');
 ```
 
 ---
-- [Volver a página principal](readme.md)
+- [Volver a página principal](README.md)
 - [Parte 2: Conversión de sistema con *Simscape Workflow Advisor*](2-sschdl.md)
 - [Parte 4: Generación de código HDL con *HDL Coder*](4-hdlcoder.md)

@@ -54,6 +54,6 @@ Esto permite saber cómo instanciar el módulo en el *top module* de un proyecto
 
 
 ---
-- [Volver a página principal](readme.md)
+- [Volver a página principal](README.md)
 - [Parte 3: Consideraciones de modelo Simulink](3-simulink.md)
 - [Parte 5: Generación de modelo de verificación](5-hdlverifier.md)
