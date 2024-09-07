@@ -39,14 +39,14 @@ A lo largo del documento, se describe el proceso desde el modelado del circuito,
 
 El siguiente diagrama muestra el sistema BRAIn. La FPGA presente en la tarjeta, encerrada en el recuadro rojo, es la **Artix XC7A35T**, y es en ésta donde se implementará el sistema.
 
-![diagrama de BRAIn](img/image.png)
+![diagrama de BRAIn](https://bitbucket.org/ac3edesarrollo/dc-hdlcoder_brain-hil/raw/ddfbf133d93063270c9c4a1f1f49811583dcbd70/img/image.png)
 
 ### Circuitos Buck/Boost Converter
 
 Estos serán los sistemas de electrónica de potencia cuya implementación será detallada en este documento.<br/>
 \**detalles de los circuitos y lo que hacen ig*\*
 
-![Boost y buck converter](img/image-1.png)
+![Boost y buck converter](https://bitbucket.org/ac3edesarrollo/dc-hdlcoder_brain-hil/raw/ddfbf133d93063270c9c4a1f1f49811583dcbd70/img/image-1.png)
 
 ### Workflow
 
@@ -59,7 +59,7 @@ El siguiente diagrama muestra el flujo de trabajo general del proceso de generac
 1. Opcionalmente, se puede generar un nuevo modelo de verificación al procesar el código HDL recién generado a través de la herramienta *HDL Verifier*.
 1. Finalmente, el código generado es implementado en la FPGA mediante Vivado.
 
-![Workflow de generación de código](img/image-2.png)
+![Workflow de generación de código](https://bitbucket.org/ac3edesarrollo/dc-hdlcoder_brain-hil/raw/ddfbf133d93063270c9c4a1f1f49811583dcbd70/img/image-2.png)
 
 En caso de que se siga el workflow completo, se tendría un total de 3 modelos del sistema:
 
