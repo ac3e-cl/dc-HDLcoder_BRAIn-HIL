@@ -18,7 +18,7 @@ Para esta sección, es necesario tener descargado el **repositorio del firmware 
 
 Al abrir Vivado, se puede acceder a la consola TCL:
 
-![Consola TCL de vivado](img/6-5.png)
+![Consola TCL de vivado](https://bitbucket.org/ac3edesarrollo/dc-hdlcoder_brain-hil/raw/ddfbf133d93063270c9c4a1f1f49811583dcbd70/img/6-5.png)
 
 Y posteriormente se deben ejecutar los siguientes comandos:
 
@@ -42,7 +42,7 @@ Con esto, se puede proceder a cargar:
 
 Recordar que BRAIn consiste en un sistema de cómputo dual DSP + FPGA:
 
-![diagrama de BRAIn](img/image.png)
+![diagrama de BRAIn](https://bitbucket.org/ac3edesarrollo/dc-hdlcoder_brain-hil/raw/ddfbf133d93063270c9c4a1f1f49811583dcbd70/img/image.png)
 
 La comunicación DSP<->FPGA se logra mediante el EMIF (*external memory interface*) de la DSP, la cual se conecta a la FPGA. El intercambio de información se realiza mediante registros que el usuario puede definir en la FPGA, y estos pueden ser de tipo escritura o tipo lectura.
 
@@ -65,9 +65,9 @@ Después de haber completado la integración del módulo generado en BRAIn, se p
 
 Los reportes post-implementación de Vivado muestran la utilización de recursos e información de timing:
 
-![Uso de recursos %](img/6-7-1.png)
-![Uso de recursos absoluto](img/6-7-2.png)
-![Reporte de timing](img/6-7-3.png)
+![Uso de recursos %](https://bitbucket.org/ac3edesarrollo/dc-hdlcoder_brain-hil/raw/ddfbf133d93063270c9c4a1f1f49811583dcbd70/img/6-7-1.png)
+![Uso de recursos absoluto](https://bitbucket.org/ac3edesarrollo/dc-hdlcoder_brain-hil/raw/ddfbf133d93063270c9c4a1f1f49811583dcbd70/img/6-7-2.png)
+![Reporte de timing](https://bitbucket.org/ac3edesarrollo/dc-hdlcoder_brain-hil/raw/ddfbf133d93063270c9c4a1f1f49811583dcbd70/img/6-7-3.png)
 
 Si las optimizaciones de timing y camino crítico se realizaron correctamente anteriormente, se debería ver algo similar a lo anterior en el reporte de timing, donde no se observan problemas.
 

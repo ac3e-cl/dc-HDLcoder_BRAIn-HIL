@@ -12,7 +12,7 @@ Si bien este paso es opcional, es altamente recomendable realizarlo para realiza
 
 En un **proyecto vacío de Simulink**, se debe cargar el add-on de HDL Verifier. Después de guardar el proyecto Simulink, la ventana se verá de la siguiente manera:
 
-![HDL Verifier en Simulink](img/5-hdlver.png)
+![HDL Verifier en Simulink](https://bitbucket.org/ac3edesarrollo/dc-hdlcoder_brain-hil/raw/ddfbf133d93063270c9c4a1f1f49811583dcbd70/img/5-hdlver.png)
 
 Si "HDL Cosimulation" está seleccionada en las opciones del menú de la izquierda, en la barra de herramientas superior se verá el botón "Import HDL Files", el cual abrirá el *Cosimulation Wizard*. Esta herramienta generará un bloque de cosimulación en el proyecto de Simulink, y nos permitirá realizar una simulación tanto en Simulink (como se ha hecho hasta el momento) como en Vivado, por ende el nombre de cosimulación.
 
@@ -22,7 +22,7 @@ La simulación en Vivado se genera en la forma de un archivo *waveform data* de 
 
 En este paso se debe seleccionar el simulador HDL que se utilizará e indicar el lugar donde se encuentra el software. En este caso, se debe seleccionar "Vivado Simulator", y permitir utilizar el ejecutable de Vivado (si es que se tiene dentro de las variables del sistema), o entregar directamente la *carpeta* donde se aloja Vivado (la cual suele ser `C:\Xilinx\Vivado\2023.2\bin`).
 
-![Tipo de cosimulación](img/5-cosimtype.png)
+![Tipo de cosimulación](https://bitbucket.org/ac3edesarrollo/dc-hdlcoder_brain-hil/raw/ddfbf133d93063270c9c4a1f1f49811583dcbd70/img/5-cosimtype.png)
 
 ### Archivos HDL
 
@@ -38,7 +38,7 @@ La compilación HDL puede demorar algunos minutos.
 
 En este paso se da la opción de hacer *debug* a las señales internas. Si esta opción se deja en "off" u "on", **no se va a generar el archivo de *waveform data* de Vivado**, por lo que se debe configurar en "wave". No es necesario cambiar el tiempo de precisión.
 
-![Opciones de simulación](img/5-simopts.png)
+![Opciones de simulación](https://bitbucket.org/ac3edesarrollo/dc-hdlcoder_brain-hil/raw/ddfbf133d93063270c9c4a1f1f49811583dcbd70/img/5-simopts.png)
 
 ### Detalles de puertos de entrada/salida y señales de control
 
@@ -46,11 +46,11 @@ Los tres siguientes pasos muestran los puertos de entrada, salida, reloj, y rese
 
 #### Puertos de entrada y salida
 
-![Puertos de entrada y salida](img/5-iop.png)
+![Puertos de entrada y salida](https://bitbucket.org/ac3edesarrollo/dc-hdlcoder_brain-hil/raw/ddfbf133d93063270c9c4a1f1f49811583dcbd70/img/5-iop.png)
 
 #### Detalles de puertos de salida
 
-![Detalles de puertos de salida](img/5-outputp.png)
+![Detalles de puertos de salida](https://bitbucket.org/ac3edesarrollo/dc-hdlcoder_brain-hil/raw/ddfbf133d93063270c9c4a1f1f49811583dcbd70/img/5-outputp.png)
 
 #### Detalles de reloj/reset
 
@@ -58,13 +58,13 @@ Para este paso debería estar el reloj en **10 nanosegundos** si fue correctamen
 
 Para el reloj, la cosimulación genera de forma automática un periodo de "condiciones iniciales" de la simulación, y aquí se puede seleccionar por cuánto tiempo se mantiene en alto la señal de reloj antes de que baje de nuevo. No hay problema con dejarlo en su valor por defecto, aunque se puede aumentar si así lo desea el usuario.
 
-![Detalles de reloj/reset](img/5-clkrst.png)
+![Detalles de reloj/reset](https://bitbucket.org/ac3edesarrollo/dc-hdlcoder_brain-hil/raw/ddfbf133d93063270c9c4a1f1f49811583dcbd70/img/5-clkrst.png)
 
 ### Alineamiento de tiempo de inicio
 
 Una vez completados los pasos anteriores, el Cosimulation Wizard genera automáticamente un diagrama que muestra las condiciones iniciales de la cosimulación. Todo lo que se encuentra después de la línea roja muestra lo que el usuario puede controlar después de haber generado e instanciado el bloque de cosimulación.
 
-![Diagrama de alineamiento de tiempo de inicio](img/5-sta.png)
+![Diagrama de alineamiento de tiempo de inicio](https://bitbucket.org/ac3edesarrollo/dc-hdlcoder_brain-hil/raw/ddfbf133d93063270c9c4a1f1f49811583dcbd70/img/5-sta.png)
 
 Aquí se puede observar la señal de reset estando en alto por 8 nanosegundos y el reloj teniendo un periodo de 10 nanosegundos, como se configuró anteriormente. El usuario puede volver al paso anterior para ajustar la señal de reset si así lo desea.
 
@@ -72,14 +72,14 @@ Aquí se puede observar la señal de reset estando en alto por 8 nanosegundos y 
 
 Por último, se debe seleccionar la escala de tiempo. Experimentalmente se ha determinado que permitir que la herramienta determine automáticamente la escala causa problemas al intentar armar el testbench. Lo que esta application note recomienda fuertemente es **considerar que 1 segundo corresponda a 10 ns en HDL**, de modo que coincida con el periodo del reloj de la FPGA de BRAIn.
 
-![Generación del bloque de cosimulación](img/5-blockgen.png)
+![Generación del bloque de cosimulación](https://bitbucket.org/ac3edesarrollo/dc-hdlcoder_brain-hil/raw/ddfbf133d93063270c9c4a1f1f49811583dcbd70/img/5-blockgen.png)
 
 
 ## Armado de testbench en Simulink
 
 Cuando el Cosimulation Wizard termine de generar el bloque de cosimulación, éste será insertado en el proyecto vacío de Simulink.
 
-![Bloque de cosimulación en Simulink](img/5-cosimblock.png)
+![Bloque de cosimulación en Simulink](https://bitbucket.org/ac3edesarrollo/dc-hdlcoder_brain-hil/raw/ddfbf133d93063270c9c4a1f1f49811583dcbd70/img/5-cosimblock.png)
 
 Como el bloque está creado para esencialmente simular código HDL directamente en Simulink, esto permite armar un testbench sin que el usuario deba escribir código manualmente, simplemente utilizando bloques de Simulink comunes y conectando las señales apropiadas.
 
@@ -87,7 +87,7 @@ El bloque de "HDL Design DLL" tiene ciertas opciones reconfigurables al hacerle 
 
 Para el caso del boost converter, así se verá el proyecto completo para la simulación en Simulink:
 
-![Testbench en Simulink](img/5-testbench.png)
+![Testbench en Simulink](https://bitbucket.org/ac3edesarrollo/dc-hdlcoder_brain-hil/raw/ddfbf133d93063270c9c4a1f1f49811583dcbd70/img/5-testbench.png)
 
 ### Consideraciones:
 
@@ -105,7 +105,7 @@ El bloque conectado a `clk_enable` debe ser configurado como tipo de dato "boole
 
 Al terminar de ejecutarse el proyecto de Simulink, se creará el archivo `hdlverifier_cosim_waves.wdb` en la carpeta de trabajo. Este archivo se puede abrir para ver las señales desde el mismo simulador de Vivado. En el menú "Objects", se puede hacer click sobre cualquier señal y luego escoger "Add to Wave Window" para hacer que la ventana de la simulación aparezca, después de esto se puede simplemente arrastrar las señales de interés.
 
-![Simulación de señales en Vivado](img/5-vivado.png)
+![Simulación de señales en Vivado](https://bitbucket.org/ac3edesarrollo/dc-hdlcoder_brain-hil/raw/ddfbf133d93063270c9c4a1f1f49811583dcbd70/img/5-vivado.png)
 
 Se puede observar que el código HDL funciona correctamente, este comportamiento demuestra que el sistema convierte los 24V de la entrada en una señal de 48V en la salida, coincidiendo con la simulación inicial desde el modelo de Simscape.
 

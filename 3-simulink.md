@@ -18,7 +18,7 @@ Recordar que el archivo del modelo de implementación quedará en la ruta `\ssch
 
 Al abrir el modelo de implementación se verá algo como lo siguiente:
 
-![Subsistema HDL](img/3-hdlsub.png)
+![Subsistema HDL](https://bitbucket.org/ac3edesarrollo/dc-hdlcoder_brain-hil/raw/ddfbf133d93063270c9c4a1f1f49811583dcbd70/img/3-hdlsub.png)
 
 Aquí, se puede distinguir el subsistema HDL en el bloque central, sus entradas por el lado izquierdo, y sus salidas por el lado derecho. Si se renombraron los bloques PS<->Simulink con nombres descriptivos como se recomendó en la sección anterior, las entradas y salidas del subsistema mantendrán estos nombres.
 
@@ -46,8 +46,8 @@ module Boost_Converter          /* nombre CORRECTO */
 
 Si se accede a las configuraciones de HDL Coder (en `HDL Code > Prepare > Settings`) se puede configurar el lenguaje HDL de salida, el *workflow*, y la frecuencia de reloj de la FPGA objetivo.
 
-![Configuración lenguaje HDL](img/3-language.png)<br/>
-![Configuración frecuencia de reloj](img/3-clock.png)
+![Configuración lenguaje HDL](https://bitbucket.org/ac3edesarrollo/dc-hdlcoder_brain-hil/raw/ddfbf133d93063270c9c4a1f1f49811583dcbd70/img/3-language.png)<br/>
+![Configuración frecuencia de reloj](https://bitbucket.org/ac3edesarrollo/dc-hdlcoder_brain-hil/raw/ddfbf133d93063270c9c4a1f1f49811583dcbd70/img/3-clock.png)
 
 - **Lenguaje HDL:**<br/>
   Configurado en nuestro caso para **SystemVerilog**, aunque en estricto rigor el lenguaje de elección no es importante, ya que Vivado soporta Verilog, SystemVerilog y VHDL.
@@ -97,11 +97,11 @@ makehdl('nombre_DUT')
 
 Si se realiza lo anterior correctamente, se verá lo siguiente por consola eventualmente:
 
-![Mensajes de HDL Coder al generar estimación de camino crítico](img/3-criticalpathmessage.png)
+![Mensajes de HDL Coder al generar estimación de camino crítico](https://bitbucket.org/ac3edesarrollo/dc-hdlcoder_brain-hil/raw/ddfbf133d93063270c9c4a1f1f49811583dcbd70/img/3-criticalpathmessage.png)
 
 Si se hace click sobre `hdlsrc\nombre_modelo_HDL\criticalPathEstimated.m`, se abrirá una ventana de Simulink que mostrará el submódulo donde se haya detectado el camino crítico, el camino crítico resaltado en azul, y el tiempo que se estima se demorará la FPGA en ejecutar el bloque de lógica combinacional:
 
-![Camino crítico detectado](img/3-criticalpath.png)
+![Camino crítico detectado](https://bitbucket.org/ac3edesarrollo/dc-hdlcoder_brain-hil/raw/ddfbf133d93063270c9c4a1f1f49811583dcbd70/img/3-criticalpath.png)
 
 Como se observa en la imagen anterior, en el caso del boost converter que se ha diseñado, el camino crítico detectado demora 27.07 nanosegundos en ejecutarse; esto es un problema, ya que el reloj de la FPGA de BRAIn es de 100 MHz, lo que equivale a un periodo de reloj de 10 nanosegundos. Esta configuración generará problemas de timing por *slack* negativo, y el módulo funcionará de manera impredecible.
 

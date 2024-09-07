@@ -21,7 +21,7 @@ La generación tardará un par de minutos. Cuando esté completa, MATLAB automá
 
 Existe una sección del reporte que sí se recomienda que se revise, y es la sección del reporte de interfaz de código:
 
-![Reporte de interfaz de código](img/4-codeint.png)
+![Reporte de interfaz de código](https://bitbucket.org/ac3edesarrollo/dc-hdlcoder_brain-hil/raw/ddfbf133d93063270c9c4a1f1f49811583dcbd70/img/4-codeint.png)
 
 Esta sección muestra el tipo de dato de cada puerto del código HDL generado. Como trabajamos con punto fijo de 32-bits, se sabe que cada puerto definido por el usuario será de ese tipo; sin embargo, la información relevante aquí es la posición de la coma decimal y también si el tipo de dato es con o sin signo. Esto no se puede configurar por el usuario, ya que SSC-HDL es quien determina automáticamente esto dependiendo de los valores que tomen los puertos al momento de realizar su simulación interna, y por esta razón es que es necesario revisar esta sección para saber exactamente qué tipo de dato de punto fijo le corresponde a cada puerto.
 

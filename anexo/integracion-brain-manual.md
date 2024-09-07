@@ -4,7 +4,7 @@
 
 Al realizar esto, se pueden identificar rápidamente los registros de escritura y lectura del módulo generado, junto con su resolución. En el caso del Boost Converter:
 
-![Puertos del módulo](img/6-1.png)
+![Puertos del módulo](../img/6-1.png)
 
 (También se puede ver rápidamente desde el módulo principal del código HDL generado.)
 

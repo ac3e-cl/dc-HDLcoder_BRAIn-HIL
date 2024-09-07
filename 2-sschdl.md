@@ -22,7 +22,7 @@ El flujo de SSC-HDL consiste principalmente en tres pasos:
 - generación de ecuaciones a partir del modelo
 - generación de modelo de implementación
 
-![Pasos del "Simscape HDL workflow advisor"](img/2-sschdlwfa.png)
+![Pasos del "Simscape HDL workflow advisor"](https://bitbucket.org/ac3edesarrollo/dc-hdlcoder_brain-hil/raw/ddfbf133d93063270c9c4a1f1f49811583dcbd70/img/2-sschdlwfa.png)
 
 A continuación se elabora más acerca de cada uno.
 
@@ -75,7 +75,7 @@ Como la tarjeta BRAIn tiene una **Artix XC7A35T**, específicamente el paquete *
 
 La configuración debería verse de la siguiente manera:
 
-![configuración de target](img/2-target.png)
+![configuración de target](https://bitbucket.org/ac3edesarrollo/dc-hdlcoder_brain-hil/raw/ddfbf133d93063270c9c4a1f1f49811583dcbd70/img/2-target.png)
 
 ## Paso 3.2: "Generate implementation model"
 
@@ -85,7 +85,7 @@ Por esta razón, la configuración "Data type precision" se dejará en la opció
 
 Al seleccionar "Fixed-point", aparece un nuevo campo "Fixed-point word length", que corresponde a la resolución en bits de los tipos de datos reales. En la plataforma BRAIn, la forma de controlar parámetros y leer valores de la FPGA es mediante registros de 16-bits de largo que se leen/escriben desde el DSP mediante código C. Por esta razón, es recomendable que el valor de este campo en SSC-HDL comience en `16`. La configuración final debería verse así:
 
-![Configuración punto fijo final](img/2-fixed-point.png)
+![Configuración punto fijo final](https://bitbucket.org/ac3edesarrollo/dc-hdlcoder_brain-hil/raw/ddfbf133d93063270c9c4a1f1f49811583dcbd70/img/2-fixed-point.png)
 
 ### CONSIDERACIÓN IMPORTANTE #1
 
@@ -93,7 +93,7 @@ A veces, seleccionar `16` como resolución de bits de los tipos de dato punto fi
 
 Simulación de modelo Simscape | Simulación de modelo Simulink con resolución 16-bits
 --- | ---
-![Simulación del boost converter original](img/1-sim2.png) | ![Simulación 16-bits](img/2-sim-16.png)
+![Simulación del boost converter original](https://bitbucket.org/ac3edesarrollo/dc-hdlcoder_brain-hil/raw/ddfbf133d93063270c9c4a1f1f49811583dcbd70/img/1-sim2.png) | ![Simulación 16-bits](https://bitbucket.org/ac3edesarrollo/dc-hdlcoder_brain-hil/raw/ddfbf133d93063270c9c4a1f1f49811583dcbd70/img/2-sim-16.png)
 
 En estos casos, es recomendable aumentar la resolución de la palabra en 8-bits hasta que la simulación del modelo de implementación coincida con aquella del modelo de Simscape. Para el boost converter, una resolución de `32` bits es necesaria para lograr que el sistema no cambie su comportamiento.
 
@@ -123,7 +123,7 @@ Este comando automáticamente cambiará varias configuraciones del archivo `.slx
 
 Si todo está en orden, se debería ver el siguiente mensaje al ejecutar el último paso:
 
-![generación de modelo de implementación](img/2-imp-model-gen.png)
+![generación de modelo de implementación](https://bitbucket.org/ac3edesarrollo/dc-hdlcoder_brain-hil/raw/ddfbf133d93063270c9c4a1f1f49811583dcbd70/img/2-imp-model-gen.png)
 
 El archivo queda guardado en la ruta `\sschdl\nombre_modelo\gmStateSpaceHDL_nombre_modelo_fixpt.slx`
 
@@ -131,8 +131,8 @@ El archivo queda guardado en la ruta `\sschdl\nombre_modelo\gmStateSpaceHDL_nomb
 
 El modelo de implementación encapsula el sistema Simscape de modo que los bloques PS<->Simulink se vuelven sus puertos de entrada y salida. Ya que mantiene el bloque de Scope del sistema original, se puede volver a ejecutar la simulación para corroborar que el comportamiento del sistema no ha cambiado.
 
-![Modelo de implementación](img/2-imp-model.png)<br/>
-![Simulación md. de imp.](img/2-sim-32.png)
+![Modelo de implementación](https://bitbucket.org/ac3edesarrollo/dc-hdlcoder_brain-hil/raw/ddfbf133d93063270c9c4a1f1f49811583dcbd70/img/2-imp-model.png)<br/>
+![Simulación md. de imp.](https://bitbucket.org/ac3edesarrollo/dc-hdlcoder_brain-hil/raw/ddfbf133d93063270c9c4a1f1f49811583dcbd70/img/2-sim-32.png)
 
 ---
 - [Volver a página principal](README.md)
