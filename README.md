@@ -91,6 +91,14 @@ A continuación se listan las secciones del documento:
 ### 5. [Generación de modelo de verificación](5-hdlverifier.md)
 ### 6. [Integración a BRAIn](6-brain.md)
 
+---
+
+### Anexos:
+
+#### - [Optimizaciones de timing mediante pipelining](anexo/timing.md)
+#### - [Flasheo de memoria de FPGA de BRAIn](anexo/flasheo.md)
+#### - [Pasos para integrar manualmente el módulo generado](anexo/integracion-brain-manual.md)
+
 ## Control mediante el DSP
 
 Vestibulum auctor tincidunt purus, sit amet condimentum ipsum. Duis vehicula dui a purus tincidunt, a tempor nulla fermentum. Sed consequat urna id justo pharetra, id scelerisque quam fermentum. Donec fermentum, arcu non dictum fermentum, dui nisi fringilla urna, a vehicula nisl lorem ut tortor.
