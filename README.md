@@ -59,7 +59,9 @@ El siguiente diagrama muestra el flujo de trabajo general del proceso de generac
 1. Opcionalmente, se puede generar un nuevo modelo de verificación al procesar el código HDL recién generado a través de la herramienta *HDL Verifier*.
 1. Finalmente, el código generado es implementado en la FPGA mediante Vivado.
 
-![Workflow de generación de código](https://bitbucket.org/ac3edesarrollo/dc-hdlcoder_brain-hil/raw/ddfbf133d93063270c9c4a1f1f49811583dcbd70/img/image-2.png)
+<!-- ![Workflow de generación de código](https://bitbucket.org/ac3edesarrollo/dc-hdlcoder_brain-hil/raw/ddfbf133d93063270c9c4a1f1f49811583dcbd70/img/image-2.png) -->
+
+![Workflow de generación de código](https://bitbucket.org/ac3edesarrollo/dc-hdlcoder_brain-hil/raw/ddfbf133d93063270c9c4a1f1f49811583dcbd70/img/4-simscapeworkflow-DEGROUPED.svg)
 
 En caso de que se siga el workflow completo, se tendría un total de 3 modelos del sistema:
 
