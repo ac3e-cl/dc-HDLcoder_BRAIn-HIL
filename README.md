@@ -61,7 +61,7 @@ El siguiente diagrama muestra el flujo de trabajo general del proceso de generac
 
 <!-- ![Workflow de generación de código](https://bitbucket.org/ac3edesarrollo/dc-hdlcoder_brain-hil/raw/ddfbf133d93063270c9c4a1f1f49811583dcbd70/img/image-2.png) -->
 
-![Workflow de generación de código](https://bitbucket.org/ac3edesarrollo/dc-hdlcoder_brain-hil/raw/ddfbf133d93063270c9c4a1f1f49811583dcbd70/img/4-simscapeworkflow-DEGROUPED.svg)
+![Workflow de generación de código](https://bitbucket.org/ac3edesarrollo/dc-hdlcoder_brain-hil/raw/10733e439bbd480a59d512ff3a0e3ef80968c4a6/img/4-simscapeworkflow-DEGROUPED.svg)
 
 En caso de que se siga el workflow completo, se tendría un total de 3 modelos del sistema:
 
