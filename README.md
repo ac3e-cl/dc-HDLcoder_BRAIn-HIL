@@ -19,7 +19,7 @@ A lo largo del documento, se describe el proceso desde el modelado del circuito,
 
 ![alt text](brain.png)
 
-> \<imagen del sistema electrónico?\> \<foto del sistema real como "resultado final"?\>
+<!-- > \<imagen del sistema electrónico?\> \<foto del sistema real como "resultado final"?\> -->
 
 <!-- ## Antecedentes?
 
@@ -46,7 +46,7 @@ El siguiente diagrama muestra el sistema BRAIn. La FPGA presente en la tarjeta, 
 
 Estos son los sistemas de electrónica de potencia cuyos modelos se implementarán en este documento.<br/>
 
-![Boost y buck converter](https://bitbucket.org/ac3edesarrollo/dc-hdlcoder_brain-hil/raw/ddfbf133d93063270c9c4a1f1f49811583dcbd70/img/image-1.png)
+![Boost y buck converter](https://bitbucket.org/ac3edesarrollo/dc-hdlcoder_brain-hil/raw/a63dd33d9e84ddf40413bd8d28052cd93cf78332/img/boost_buck.svg)
 
 Ambos convertidores son un ejemplo de fuentes conmutadas dc-dc, controladas por PWM, y son esenciales para varios sistemas de potencia gracias a su capacidad de aumentar o disminuir el voltaje de la entrada con un alto grado de eficiencia.
 

@@ -6,7 +6,7 @@
 
 Usando nuevamente la imagen de la página principal como referencia:
 
-![Boost y buck converter](https://bitbucket.org/ac3edesarrollo/dc-hdlcoder_brain-hil/raw/ddfbf133d93063270c9c4a1f1f49811583dcbd70/img/image-1.png)
+![Boost y buck converter](https://bitbucket.org/ac3edesarrollo/dc-hdlcoder_brain-hil/raw/a63dd33d9e84ddf40413bd8d28052cd93cf78332/img/boost_buck.svg)
 
 Los parámetros que se implementarán para cada sistema son los siguientes:
 

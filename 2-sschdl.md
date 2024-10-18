@@ -75,7 +75,7 @@ Como la tarjeta BRAIn tiene una **Artix XC7A35T**, específicamente el paquete *
 
 La configuración se debe ver de la siguiente manera:
 
-![configuración de target](https://bitbucket.org/ac3edesarrollo/dc-hdlcoder_brain-hil/raw/ddfbf133d93063270c9c4a1f1f49811583dcbd70/img/2-target.png)
+![configuración de target](https://bitbucket.org/ac3edesarrollo/dc-hdlcoder_brain-hil/raw/a63dd33d9e84ddf40413bd8d28052cd93cf78332/img/2-target.png)
 
 ## Paso 3.2: "Generate implementation model"
 
@@ -85,7 +85,7 @@ Por esta razón, la configuración "Data type precision" se dejará en la opció
 
 Al seleccionar "Fixed-point", aparece un nuevo campo "Fixed-point word length", que corresponde a la resolución en bits de los tipos de datos reales. En la plataforma BRAIn, la forma de controlar parámetros y leer valores de la FPGA es mediante registros de 16-bits de largo que se leen/escriben desde el DSP mediante código C. Por esta razón, es recomendable que el valor de este campo en SSC-HDL comience en `16`. La configuración final se debe ver así:
 
-![Configuración punto fijo final](https://bitbucket.org/ac3edesarrollo/dc-hdlcoder_brain-hil/raw/ddfbf133d93063270c9c4a1f1f49811583dcbd70/img/2-fixed-point.png)
+![Configuración punto fijo final](https://bitbucket.org/ac3edesarrollo/dc-hdlcoder_brain-hil/raw/a63dd33d9e84ddf40413bd8d28052cd93cf78332/img/2-fixed-point.png)
 
 ### CONSIDERACIÓN IMPORTANTE #1
 
