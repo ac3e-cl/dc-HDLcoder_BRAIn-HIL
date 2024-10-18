@@ -10,7 +10,9 @@ Una vez que se tiene el código HDL generado y validado, se puede proceder a imp
 1. Modificar el *top module* de BRAIn para incluir los nuevos registros e instanciar el módulo.
 1. Sintetizar y flashear BRAIn.
 
-Se ha creado una simple GUI en Python para manejar este proceso. Sin embargo, si el usuario desea hacer la integración de forma manual, o corroborar que la implementación se ha llevado a cabo correctamente, también se tiene una pequeña guía con los detalles de implementación.
+<!-- Se ha creado una simple GUI en Python para manejar este proceso. Sin embargo, si el usuario desea hacer la integración de forma manual, o corroborar que la implementación se ha llevado a cabo correctamente, también se tiene una pequeña guía con los detalles de implementación. -->
+
+Se ha desarrollado una guía con los detalles de la integración manual a BRAIn, con un enlace disponible más adelante en esta sección.
 
 ## Consideración previa
 
@@ -42,7 +44,7 @@ Con esto, se puede proceder a cargar:
 
 Recordar que BRAIn consiste en un sistema de cómputo dual DSP + FPGA:
 
-![diagrama de BRAIn](https://bitbucket.org/ac3edesarrollo/dc-hdlcoder_brain-hil/raw/ddfbf133d93063270c9c4a1f1f49811583dcbd70/img/image.png)
+![diagrama de BRAIn](https://bitbucket.org/ac3edesarrollo/dc-hdlcoder_brain-hil/raw/10733e439bbd480a59d512ff3a0e3ef80968c4a6/img/image.png)
 
 La comunicación DSP<->FPGA se logra mediante el EMIF (*external memory interface*) de la DSP, la cual se conecta a la FPGA. El intercambio de información se realiza mediante registros que el usuario puede definir en la FPGA, y estos pueden ser de tipo escritura o tipo lectura.
 
@@ -52,8 +54,9 @@ Cada registro es de 16 bits de largo, y tiene una dirección hexadecimal en memo
 
 ### * Mediante herramienta Python:
 
-Descargar el programa Python desde el siguiente enlace: [**link**](hola)<br/>
-Requiere Python 3 instalado en la máquina del usuario.
+*(por desarrollar)*
+<!-- Descargar el programa Python desde el siguiente enlace: [**link**](hola)<br/>
+Requiere Python 3 instalado en la máquina del usuario. -->
 
 ### * Proceso manual:
 

@@ -37,7 +37,7 @@ Es posible que al ejecutar este paso, se obtenga el siguiente mensaje de adverte
 > ***Warning***<br/>
 > *To use equations optimized for FPGA HIL, in the Configuration Parameters dialog box, navigate to the Hardware Implementation pane and set the 'Device vendor' to 'ASIC/FPGA'. **Click here to use FPGA HIL optimized equations**.*
 
-Al hacer click sobre el texto y ejecutar nuevamente el paso, la advertencia debería desaparecer, ya que SSC-HDL se encargará de cambiar la configuración relevante. Esto no debería afectar en el comportamiento del sistema.
+SSC-HDL se encargará de cambiar la configuración relevante al hacer click sobre el texto y ejecutar nuevamente el paso, y la advertencia desaparecerá.
 
 ## Paso 1.2: "Check model compatibility"
 
@@ -58,7 +58,7 @@ Como se mencionó en la sección 1 (Diseño de sistema en Simscape), es posible 
 > ***Warning***<br/>
 > The Nonlinear iterations parameter value 'x' is greater than the minimum number of iterations for convergence. To help the simulation run with a higher sampling rate, in the Solver Configuration block, set Nonlinear iterations to 'y'.
 
-donde `x` e `y` son números determinados por SSC-HDL. Al realizar el cambio correspondiente en el *solver configuration*, la advertencia debería desaparecer.
+donde `x` e `y` son números determinados por SSC-HDL. Al realizar el cambio correspondiente en el *solver configuration*, la advertencia desaparecerá.
 
 
 ## Paso 3.1: "Set target"
@@ -73,7 +73,7 @@ Como la tarjeta BRAIn tiene una **Artix XC7A35T**, específicamente el paquete *
 - "Package": **fgg484**
 - "Speed": **-2**
 
-La configuración debería verse de la siguiente manera:
+La configuración se debe ver de la siguiente manera:
 
 ![configuración de target](https://bitbucket.org/ac3edesarrollo/dc-hdlcoder_brain-hil/raw/ddfbf133d93063270c9c4a1f1f49811583dcbd70/img/2-target.png)
 
@@ -83,23 +83,21 @@ Finalmente esta tarea es aquella que genera el modelo de implementación. Aquí 
 
 Por esta razón, la configuración "Data type precision" se dejará en la opción **Fixed-point**. Dado que, por lo general, los sistemas de electrónica de potencia no requieren precisión decimal tan alta cuando se quiere realizar modelos que emulen sistemas reales, trabajar con punto fijo en lugar de punto flotante cumple con nuestros propósitos de generar modelos optimizados en rendimiento y uso de recursos.
 
-Al seleccionar "Fixed-point", aparece un nuevo campo "Fixed-point word length", que corresponde a la resolución en bits de los tipos de datos reales. En la plataforma BRAIn, la forma de controlar parámetros y leer valores de la FPGA es mediante registros de 16-bits de largo que se leen/escriben desde el DSP mediante código C. Por esta razón, es recomendable que el valor de este campo en SSC-HDL comience en `16`. La configuración final debería verse así:
+Al seleccionar "Fixed-point", aparece un nuevo campo "Fixed-point word length", que corresponde a la resolución en bits de los tipos de datos reales. En la plataforma BRAIn, la forma de controlar parámetros y leer valores de la FPGA es mediante registros de 16-bits de largo que se leen/escriben desde el DSP mediante código C. Por esta razón, es recomendable que el valor de este campo en SSC-HDL comience en `16`. La configuración final se debe ver así:
 
 ![Configuración punto fijo final](https://bitbucket.org/ac3edesarrollo/dc-hdlcoder_brain-hil/raw/ddfbf133d93063270c9c4a1f1f49811583dcbd70/img/2-fixed-point.png)
 
 ### CONSIDERACIÓN IMPORTANTE #1
 
-A veces, seleccionar `16` como resolución de bits de los tipos de dato punto fijo puede llegar a ser insuficiente; de hecho, para el **boost converter** si se selecciona `16` como longitud de palabras para punto fijo, al simular el modelo de implementación se verá que el comportamiento del sistema ha cambiado totalmente:
+A veces, seleccionar `16` como resolución de bits de los tipos de dato punto fijo puede llegar a ser insuficiente; para el **boost converter** si se selecciona `16` como longitud de palabras para punto fijo, al simular el modelo de implementación se verá que el comportamiento del sistema ha cambiado totalmente:
 
 Simulación de modelo Simscape | Simulación de modelo Simulink con resolución 16-bits
 --- | ---
 ![Simulación del boost converter original](https://bitbucket.org/ac3edesarrollo/dc-hdlcoder_brain-hil/raw/ddfbf133d93063270c9c4a1f1f49811583dcbd70/img/1-sim2.png) | ![Simulación 16-bits](https://bitbucket.org/ac3edesarrollo/dc-hdlcoder_brain-hil/raw/ddfbf133d93063270c9c4a1f1f49811583dcbd70/img/2-sim-16.png)
 
-En estos casos, es recomendable aumentar la resolución de la palabra en 8-bits hasta que la simulación del modelo de implementación coincida con aquella del modelo de Simscape. Para el boost converter, una resolución de `32` bits es necesaria para lograr que el sistema no cambie su comportamiento.
+En estos casos, se recomienda aumentar en `8` bits la resolución hasta que el problema se solucione. Para el boost converter, una resolución de `32` bits es necesaria para lograr que el sistema no cambie su comportamiento.
 
 Se sugiere que no se llegue a usar una resolución mayor a 32-bits, ya que el uso de recursos aumenta considerablemente y además se vuelve complicado controlar los parámetros desde el DSP de la BRAIn. Con 32-bits, es posible utilizar dos registros de 16-bits concatenados, por lo que hasta este punto es viable.
-
-> Esto no ocurre con el buck converter, el usuario puede confirmar que dicho sistema funciona correctamente con una resolución de 16-bits.
 
 
 ### CONSIDERACIÓN IMPORTANTE #2
@@ -118,6 +116,17 @@ hdlsetup('nombre_modelo')
 ```
 
 Este comando automáticamente cambiará varias configuraciones del archivo `.slx` para adaptarse a la generación de código HDL. Posteriormente, simplemente hay que ejecutar nuevamente SSC-HDL y proceder normalmente.
+
+### CONSIDERACIÓN IMPORTANTE #3
+
+SSC-HDL determina automáticamente la posición del punto decimal de los puertos de entrada/salida, junto con su asignación (con o sin signo). Esto lo hace analizando los valores que toman estos puertos durante la simulación interna, y por ende el usuario no tiene control *directo* sobre esto (a diferencia de la resolución en bits/largo de la palabra).
+
+Por ejemplo:
+
+- Si el máximo valor que toma un puerto de entrada es `50`, entonces *todos* los puertos de entrada tendrán **6** bits para la parte entera (`d50 = b110010`), y **26** bits para la parte decimal.
+- Si el máximo valor que alcanza un puerto de salida es `68`, y además otra salida toma valores *negativos*, entonces *todos* los puertos de salida tendrán **8** bits para la parte entera: *7* bits por el `68` (`d68 = b1000100`), y *1* bit para representar el signo negativo.
+
+Es importante tener esto en cuenta si existe la posibilidad de que el usuario quiera utilizar otros valores para probar el código generado, ya que se podría llegar a tener problemas de *overflow* o similar. En este caso, se sugiere que, al simular el modelo en Simscape, las entradas pasen por un **rango de valores constantes**.
 
 ## Modelo de implementación generado
 

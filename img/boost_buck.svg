@@ -1,0 +1,376 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="191.77939mm"
+   height="36.130539mm"
+   viewBox="0 0 191.7794 36.130539"
+   version="1.1"
+   id="svg1"
+   sodipodi:docname="an_buckboost.svg"
+   inkscape:version="1.3.2 (091e20e, 2023-11-25, custom)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     inkscape:zoom="4.1373683"
+     inkscape:cx="340.55465"
+     inkscape:cy="108.40224"
+     inkscape:window-width="1920"
+     inkscape:window-height="1017"
+     inkscape:window-x="1912"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="g2" />
+  <defs
+     id="defs1" />
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(-18.432922,-25.234965)">
+    <path
+       id="path67"
+       d="m 101.63369,52.37686 h 2.60775"
+       style="fill:none;stroke:#231f20 icc-color(sRGB-IEC61966-2, 0.1, 0.13723755, 0.12156677, 0.12548828);stroke-width:0.362174;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:3.864;stroke-dasharray:none;stroke-opacity:1" />
+    <path
+       id="path68"
+       d="m 101.66312,46.442857 0.54766,3.26304 h 0.45636 l 1.64292,-3.26304 h -0.46776 l -1.06676,2.190566 -0.25101,0.547649 -0.0742,-0.547649 -0.33086,-2.190566 z m 0,0"
+       style="fill:#231f20 icc-color(sRGB-IEC61966-2, 0.1, 0.13723755, 0.12156677, 0.12548828);fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.486792"
+       aria-label="V" />
+    <path
+       id="path69"
+       d="m 105.92448,49.740119 c 0,0.405023 -0.251,1.066762 -0.82718,1.066762 -0.33656,0 -0.59328,-0.176846 -0.59328,-0.650327 0,-0.553348 0.30235,-1.061049 0.82146,-1.061049 0.43356,0 0.599,0.262413 0.599,0.644614 z m 0.27952,-0.02856 c 0,-0.507715 -0.29665,-0.861407 -0.83857,-0.861407 -0.73019,0 -1.14092,0.621804 -1.14092,1.294953 0,0.604694 0.34227,0.907027 0.84998,0.907027 0.69597,0 1.12951,-0.621789 1.12951,-1.340573 z m 0,0"
+       style="fill:#231f20 icc-color(sRGB-IEC61966-2, 0.1, 0.13723755, 0.12156677, 0.12548828);fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.486792"
+       aria-label="O" />
+    <path
+       id="path85"
+       d="m 18.432922,45.870973 0.547642,3.26303 h 0.456367 l 1.642928,-3.26303 H 20.61208 l -1.066759,2.190569 -0.251002,0.547636 -0.07415,-0.547636 -0.330863,-2.190569 z m 0,0"
+       style="fill:#231f20 icc-color(sRGB-IEC61966-2, 0.1, 0.13723755, 0.12156677, 0.12548828);fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.486792"
+       aria-label="V" />
+    <path
+       id="path86"
+       d="m 20.942952,50.434658 h 0.439253 l 0.690258,-3.263038 h -0.439256 z m 0,0"
+       style="fill:#231f20 icc-color(sRGB-IEC61966-2, 0.1, 0.13723755, 0.12156677, 0.12548828);fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.486792"
+       aria-label="I" />
+    <path
+       id="path10"
+       d="m 206.28471,53.530321 h 2.60872"
+       style="fill:none;stroke:#231f20 icc-color(sRGB-IEC61966-2, 0.1, 0.13723755, 0.12156677, 0.12548828);stroke-width:0.324691;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:3.864;stroke-dasharray:none;stroke-opacity:1" />
+    <g
+       id="g2"
+       style="stroke:#000000;stroke-opacity:1"
+       transform="matrix(1.3798861,0,0,1.3798861,-7.0024089,-9.5864097)">
+      <path
+         id="path59"
+         d="m 67.284899,42.986579 c -0.83643,-0.6156 -2.62819,-1.47779 -4.06153,-0.12312"
+         style="fill:none;stroke:#000000;stroke-width:0.396875;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:3.864;stroke-dasharray:none;stroke-opacity:1" />
+      <path
+         id="path60"
+         d="m 67.297959,41.176827 h -4.00191"
+         style="fill:none;stroke:#000000;stroke-width:0.396875;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:3.864;stroke-dasharray:none;stroke-opacity:1" />
+      <path
+         id="path61"
+         d="m 64.515249,33.068584 c 0,-0.3429 0.27763,-0.62089 0.62088,-0.62089 0.3429,0 0.62054,0.27799 0.62054,0.62089 0,0.3429 -0.27764,0.620889 -0.62054,0.620889 -0.34325,0 -0.62088,-0.277989 -0.62088,-0.620889"
+         style="fill:#231f20 icc-color(sRGB-IEC61966-2, 0.1, 0.13723755, 0.12156677, 0.12548828);fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:0.396875;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:3.864;stroke-dasharray:none;stroke-opacity:1" />
+      <path
+         id="path62"
+         d="m 64.515249,50.288729 c 0,-0.3429 0.27763,-0.62089 0.62088,-0.62089 0.3429,0 0.62054,0.27799 0.62054,0.62089 0,0.3429 -0.27764,0.62089 -0.62054,0.62089 -0.34325,0 -0.62088,-0.27799 -0.62088,-0.62089"
+         style="fill:#231f20 icc-color(sRGB-IEC61966-2, 0.1, 0.13723755, 0.12156677, 0.12548828);fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:0.396875;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:3.864;stroke-dasharray:none;stroke-opacity:1" />
+      <path
+         id="path63"
+         d="m 65.183759,42.074999 v 7.75758"
+         style="fill:none;stroke:#000000;stroke-width:0.396875;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:3.864;stroke-dasharray:none;stroke-opacity:1" />
+      <path
+         id="path64"
+         d="m 65.183759,33.37691 v 7.875411"
+         style="fill:none;stroke:#000000;stroke-width:0.396875;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:3.864;stroke-dasharray:none;stroke-opacity:1" />
+      <path
+         id="path65"
+         d="m 45.780629,33.091867 c 0,-0.3429 0.27799,-0.62089 0.62089,-0.62089 0.3429,0 0.62124,0.27799 0.62124,0.62089 0,0.3429 -0.27834,0.62089 -0.62124,0.62089 -0.3429,0 -0.62089,-0.27799 -0.62089,-0.62089"
+         style="fill:#231f20 icc-color(sRGB-IEC61966-2, 0.1, 0.13723755, 0.12156677, 0.12548828);fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:0.396875;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:3.864;stroke-dasharray:none;stroke-opacity:1" />
+      <path
+         id="path66"
+         d="m 79.578549,38.672609 h -0.71521 v 0.239779 h 0.71521 v 0.711068 h 0.23977 v -0.711068 h 0.71107 v -0.239779 h -0.71107 v -0.711067 h -0.23977 z m 0,0"
+         style="fill:#231f20 icc-color(sRGB-IEC61966-2, 0.1, 0.13723755, 0.12156677, 0.12548828);fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:0;stroke-opacity:1;stroke-dasharray:none"
+         aria-label="+" />
+      <path
+         id="path70"
+         d="m 57.547529,33.260848 c 0.054,-0.971902 0.62054,-1.781527 1.21462,-1.781527 0.59372,0 1.16063,0.809625 1.21496,1.781527"
+         style="fill:none;stroke:#000000;stroke-width:0.396875;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:3.864;stroke-dasharray:none;stroke-opacity:1" />
+      <path
+         id="path71"
+         d="m 55.117599,33.126085 c 0.054,-0.971901 0.62089,-1.781881 1.21496,-1.781881 0.59373,0 1.161,0.80998 1.21497,1.781881"
+         style="fill:none;stroke:#000000;stroke-width:0.396875;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:3.864;stroke-dasharray:none;stroke-opacity:1" />
+      <path
+         id="path72"
+         d="m 52.688019,33.126085 c 0.054,-0.971901 0.62124,-1.781881 1.21497,-1.781881 0.59372,0 1.16063,0.80998 1.21461,1.781881"
+         style="fill:none;stroke:#000000;stroke-width:0.396875;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:3.864;stroke-dasharray:none;stroke-opacity:1" />
+      <path
+         id="path75"
+         d="m 76.051079,39.460565 0.91122,0.540102 -1.68733,0.809625 1.85631,0.809977 -1.95756,0.94509 1.88983,0.94474 -1.75472,0.80998 0.81033,0.53975"
+         style="fill:none;stroke:#000000;stroke-width:0.396875;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:3.864;stroke-dasharray:none;stroke-opacity:1" />
+      <path
+         id="path77"
+         d="m 39.728729,34.470523 -0.0286,3.013075"
+         style="fill:none;stroke:#000000;stroke-width:0.396875;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:3.864;stroke-dasharray:none;stroke-opacity:1" />
+      <path
+         id="path78"
+         d="m 39.728729,34.470523 -0.71332,0.457552 0.73801,-1.867958 0.6724,1.892654 -0.69709,-0.482248"
+         style="fill:#231f20 icc-color(sRGB-IEC61966-2, 0.1, 0.13723755, 0.12156677, 0.12548828);fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.396875;stroke-dasharray:none;stroke-opacity:1" />
+      <path
+         id="path79"
+         d="m 45.777809,50.278489 c 0,-0.34325 0.27799,-0.62089 0.62089,-0.62089 0.3429,0 0.62124,0.27764 0.62124,0.62089 0,0.3429 -0.27834,0.62089 -0.62124,0.62089 -0.3429,0 -0.62089,-0.27799 -0.62089,-0.62089"
+         style="fill:#231f20 icc-color(sRGB-IEC61966-2, 0.1, 0.13723755, 0.12156677, 0.12548828);fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:0.396875;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:3.864;stroke-dasharray:none;stroke-opacity:1" />
+      <path
+         id="path84"
+         d="m 35.819594,40.992325 c 0,-0.3429 0.278342,-0.62089 0.62089,-0.62089 0.343252,0 0.621242,0.27799 0.621242,0.62089 0,0.3429 -0.27799,0.620894 -0.621242,0.620894 -0.342548,0 -0.62089,-0.277994 -0.62089,-0.620894"
+         style="fill:#ffffff icc-color(sRGB-IEC61966-2, 0.1, 1, 1, 1);fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:0.396875;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:3.864;stroke-dasharray:none;stroke-opacity:1" />
+      <path
+         id="path87"
+         d="m 23.330555,40.877673 h 7.559323"
+         style="fill:none;stroke:#000000;stroke-width:0.396875;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:3.864;stroke-dasharray:none;stroke-opacity:1" />
+      <path
+         id="path88"
+         d="m 39.733659,33.113034 h 8.52629"
+         style="fill:none;stroke:#000000;stroke-width:0.396875;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:3.864;stroke-dasharray:none;stroke-opacity:1" />
+      <path
+         id="path89"
+         d="m 46.401159,33.113034 h 6.2611"
+         style="fill:none;stroke:#000000;stroke-width:0.396875;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:3.864;stroke-dasharray:none;stroke-opacity:1" />
+      <path
+         id="path90"
+         d="m 60.068479,33.113034 h 15.93109 v 6.477351"
+         style="fill:none;stroke:#000000;stroke-width:0.396875;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:3.864;stroke-dasharray:none;stroke-opacity:1" />
+      <path
+         id="path91"
+         d="m 76.117049,44.878529 v 5.40702"
+         style="fill:none;stroke:#000000;stroke-width:0.396875;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:3.864;stroke-dasharray:none;stroke-opacity:1" />
+      <path
+         id="path92"
+         d="m 24.745547,42.228109 h 4.323998"
+         style="fill:none;stroke:#000000;stroke-width:0.396875;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:3.864;stroke-dasharray:none;stroke-opacity:1" />
+      <path
+         id="path93"
+         d="m 44.861639,40.703048 h 2.82505"
+         style="fill:none;stroke:#000000;stroke-width:0.396875;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:3.864;stroke-dasharray:none;stroke-opacity:1" />
+      <path
+         id="path94"
+         d="M 46.365179,40.627552 V 32.958517"
+         style="fill:none;stroke:#000000;stroke-width:0.396875;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:3.864;stroke-dasharray:none;stroke-opacity:1" />
+      <path
+         id="path95"
+         d="m 46.365179,50.392089 v -7.62494"
+         style="fill:none;stroke:#000000;stroke-width:0.396875;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:3.864;stroke-dasharray:none;stroke-opacity:1" />
+      <path
+         id="path96"
+         d="m 36.469763,38.557452 v 1.763183"
+         style="fill:none;stroke:#000000;stroke-width:0.396875;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:3.864;stroke-dasharray:none;stroke-opacity:1" />
+      <path
+         id="path97"
+         d="m 34.324521,38.557452 h 4.349044"
+         style="fill:none;stroke:#000000;stroke-width:0.396875;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:3.864;stroke-dasharray:none;stroke-opacity:1" />
+      <path
+         id="path98"
+         d="M 76.117049,50.285899 H 26.919363 v -8.00417"
+         style="fill:none;stroke:#000000;stroke-width:0.396875;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:3.864;stroke-dasharray:none;stroke-opacity:1" />
+      <path
+         id="path99"
+         d="m 26.919363,40.753848 v -7.64046"
+         style="fill:none;stroke:#000000;stroke-width:0.396875;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:3.864;stroke-dasharray:none;stroke-opacity:1" />
+      <path
+         id="path100"
+         d="m 46.347539,40.761608 -1.30951,2.119841 h 2.58974 l -1.28023,-2.119841"
+         style="fill:#ffffff icc-color(sRGB-IEC61966-2, 0.1, 1, 1, 1);fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:0.396875;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:3.864;stroke-dasharray:none;stroke-opacity:1" />
+      <path
+         id="path160"
+         d="m 26.862568,33.113034 h 6.406091 l -0.0021,4.359626 h 6.52957 v -3.066695"
+         style="fill:none;stroke:#000000;stroke-width:0.396875;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:3.864;stroke-dasharray:none;stroke-opacity:1" />
+      <path
+         id="path3"
+         d="m 142.59609,41.422891 h -3.93983"
+         style="fill:none;stroke:#000000;stroke-width:0.396875;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:3.864;stroke-dasharray:none;stroke-opacity:1" />
+      <path
+         id="path4"
+         d="m 142.58374,43.151149 c -0.82338,-0.588081 -2.58727,-1.411465 -3.99909,-0.117827"
+         style="fill:none;stroke:#000000;stroke-width:0.396875;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:3.864;stroke-dasharray:none;stroke-opacity:1" />
+      <path
+         id="path5"
+         d="m 139.87687,33.369681 c 0,-0.3429 0.27835,-0.621242 0.6216,-0.621242 0.3429,0 0.62124,0.278342 0.62124,0.621242 0,0.343251 -0.27834,0.621241 -0.62124,0.621241 -0.34325,0 -0.6216,-0.27799 -0.6216,-0.621241"
+         style="fill:#231f20 icc-color(sRGB-IEC61966-2, 0.1, 0.13723755, 0.12156677, 0.12548828);fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:0.396875;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:3.864;stroke-dasharray:none;stroke-opacity:1" />
+      <path
+         id="path6"
+         d="m 139.99435,50.598995 c 0,-0.3429 0.27834,-0.621242 0.62159,-0.621242 0.34326,0 0.6216,0.278342 0.6216,0.621242 0,0.343252 -0.27834,0.621242 -0.6216,0.621242 -0.34325,0 -0.62159,-0.27799 -0.62159,-0.621242"
+         style="fill:#231f20 icc-color(sRGB-IEC61966-2, 0.1, 0.13723755, 0.12156677, 0.12548828);fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:0.396875;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:3.864;stroke-dasharray:none;stroke-opacity:1" />
+      <path
+         id="path7"
+         d="m 140.5468,33.619095 v 7.879644"
+         style="fill:none;stroke:#000000;stroke-width:0.396875;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:3.864;stroke-dasharray:none;stroke-opacity:1" />
+      <path
+         id="path8"
+         d="m 140.5468,42.322122 v 7.761817"
+         style="fill:none;stroke:#000000;stroke-width:0.396875;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:3.864;stroke-dasharray:none;stroke-opacity:1" />
+      <path
+         id="path9"
+         d="m 121.13309,33.334049 c 0,-0.3429 0.27834,-0.621242 0.62124,-0.621242 0.3429,0 0.62124,0.278342 0.62124,0.621242 0,0.343252 -0.27834,0.621242 -0.62124,0.621242 -0.3429,0 -0.62124,-0.27799 -0.62124,-0.621242"
+         style="fill:#231f20 icc-color(sRGB-IEC61966-2, 0.1, 0.13723755, 0.12156677, 0.12548828);fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:0.396875;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:3.864;stroke-dasharray:none;stroke-opacity:1" />
+      <path
+         id="path11"
+         d="m 108.22812,33.248679 c 0.054,-0.972257 0.62124,-1.78294 1.21568,-1.78294 0.59442,0 1.16134,0.810683 1.21567,1.78294 0.054,-0.972257 0.62089,-1.78294 1.21496,-1.78294 0.59443,0 1.1617,0.810683 1.21568,1.78294"
+         style="fill:none;stroke:#000000;stroke-width:0.396875;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:3.864;stroke-dasharray:none;stroke-opacity:1" />
+      <path
+         id="path12"
+         d="m 113.09011,33.383791 c 0.054,-0.972257 0.62124,-1.78294 1.21567,-1.78294 0.59408,0 1.16134,0.810683 1.21567,1.78294"
+         style="fill:none;stroke:#000000;stroke-width:0.396875;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:3.864;stroke-dasharray:none;stroke-opacity:1" />
+      <path
+         id="path13"
+         d="m 120.37532,44.88082 -2.50331,0.02117"
+         style="fill:none;stroke:#000000;stroke-width:0.396875;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:3.864;stroke-dasharray:none;stroke-opacity:1" />
+      <path
+         id="path14"
+         d="m 120.37532,44.88082 -0.47025,-0.705556 1.88136,0.705556 -1.88136,0.705557 0.47025,-0.705557"
+         style="fill:#231f20 icc-color(sRGB-IEC61966-2, 0.1, 0.13723755, 0.12156677, 0.12548828);fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.396875;stroke-dasharray:none;stroke-opacity:1" />
+      <path
+         id="path15"
+         d="m 121.12991,50.529497 c 0,-0.3429 0.27834,-0.621242 0.62124,-0.621242 0.3429,0 0.62125,0.278342 0.62125,0.621242 0,0.343252 -0.27835,0.621242 -0.62125,0.621242 -0.3429,0 -0.62124,-0.27799 -0.62124,-0.621242"
+         style="fill:#231f20 icc-color(sRGB-IEC61966-2, 0.1, 0.13723755, 0.12156677, 0.12548828);fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:0.396875;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:3.864;stroke-dasharray:none;stroke-opacity:1" />
+      <path
+         id="path17"
+         d="m 151.48573,45.127057 v 5.409848"
+         style="fill:none;stroke:#000000;stroke-width:0.396875;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:3.864;stroke-dasharray:none;stroke-opacity:1" />
+      <path
+         id="path18"
+         d="m 132.37117,33.35557 h 18.99709 v 6.480527"
+         style="fill:none;stroke:#000000;stroke-width:0.396875;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:3.864;stroke-dasharray:none;stroke-opacity:1" />
+      <path
+         id="path19"
+         d="m 121.75433,33.35557 h 8.73548"
+         style="fill:none;stroke:#000000;stroke-width:0.396875;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:3.864;stroke-dasharray:none;stroke-opacity:1" />
+      <path
+         id="path20"
+         d="m 115.55355,33.35557 h 8.06027"
+         style="fill:none;stroke:#000000;stroke-width:0.396875;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:3.864;stroke-dasharray:none;stroke-opacity:1" />
+      <path
+         id="path21"
+         d="m 98.671016,41.359039 h 7.563204"
+         style="fill:none;stroke:#000000;stroke-width:0.396875;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:3.864;stroke-dasharray:none;stroke-opacity:1" />
+      <path
+         id="path22"
+         d="m 100.08707,42.710179 h 4.32647"
+         style="fill:none;stroke:#000000;stroke-width:0.396875;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:3.864;stroke-dasharray:none;stroke-opacity:1" />
+      <path
+         id="path23"
+         d="M 102.2623,41.272962 V 33.35557"
+         style="fill:none;stroke:#000000;stroke-width:0.396875;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:3.864;stroke-dasharray:none;stroke-opacity:1" />
+      <path
+         id="path24"
+         d="M 151.48573,50.536905 H 102.2623 V 42.91867"
+         style="fill:none;stroke:#000000;stroke-width:0.396875;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:3.864;stroke-dasharray:none;stroke-opacity:1" />
+      <path
+         id="path25"
+         d="M 121.71835,50.643091 V 44.998293"
+         style="fill:none;stroke:#000000;stroke-width:0.396875;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:3.864;stroke-dasharray:none;stroke-opacity:1" />
+      <path
+         id="path26"
+         d="M 121.71835,38.412639 V 33.201054"
+         style="fill:none;stroke:#000000;stroke-width:0.396875;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:3.864;stroke-dasharray:none;stroke-opacity:1" />
+      <path
+         id="path27"
+         d="m 132.27205,32.00302 v 2.893484"
+         style="fill:none;stroke:#000000;stroke-width:0.396875;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:3.864;stroke-dasharray:none;stroke-opacity:1" />
+      <path
+         id="path28"
+         d="m 132.09566,33.380264 -2.12055,-1.310217 v 2.591152 l 2.12055,-1.280935"
+         style="fill:#ffffff icc-color(sRGB-IEC61966-2, 0.1, 1, 1, 1);fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:0.396875;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:3.864;stroke-dasharray:none;stroke-opacity:1" />
+      <path
+         id="path58"
+         d="m 102.2623,33.35557 h 6.17608"
+         style="fill:none;stroke:#000000;stroke-width:0.396875;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:3.864;stroke-dasharray:none;stroke-opacity:1" />
+      <path
+         id="path59-4"
+         d="m 113.08411,41.625032 c 0,-0.343252 0.27834,-0.621241 0.62124,-0.621241 0.3429,0 0.62124,0.277989 0.62124,0.621241 0,0.3429 -0.27834,0.621242 -0.62124,0.621242 -0.3429,0 -0.62124,-0.278342 -0.62124,-0.621242"
+         style="fill:#ffffff icc-color(sRGB-IEC61966-2, 0.1, 1, 1, 1);fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:0.396875;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:3.864;stroke-dasharray:none;stroke-opacity:1" />
+      <path
+         id="path60-3"
+         d="m 116.14163,39.449099 v 4.35116"
+         style="fill:none;stroke:#000000;stroke-width:0.396875;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:3.864;stroke-dasharray:none;stroke-opacity:1" />
+      <path
+         id="path61-3"
+         d="m 116.14163,41.62468 h -1.76389"
+         style="fill:none;stroke:#000000;stroke-width:0.396875;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:3.864;stroke-dasharray:none;stroke-opacity:1" />
+      <path
+         id="path111"
+         d="m 121.78996,38.358312 h -4.56389"
+         style="fill:none;stroke:#000000;stroke-width:0.396875;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:3.864;stroke-dasharray:none;stroke-opacity:1" />
+      <path
+         id="path112"
+         d="m 117.25853,38.294812 v 6.703483"
+         style="fill:none;stroke:#000000;stroke-width:0.396875;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:3.864;stroke-dasharray:none;stroke-opacity:1" />
+      <path
+         id="path113"
+         d="m 117.2296,44.891049 h 3.26284"
+         style="fill:none;stroke:#000000;stroke-width:0.396875;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:3.864;stroke-dasharray:none;stroke-opacity:1" />
+      <path
+         id="path114"
+         d="m 151.41871,39.705922 0.91193,0.540457 -1.68804,0.810328 1.85666,0.80998 -1.95826,0.945795 1.89088,0.945092 -1.75577,0.810331 0.81068,0.540457"
+         style="fill:none;stroke:#000000;stroke-width:0.396875;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:3.864;stroke-dasharray:none;stroke-opacity:1" />
+    </g>
+    <path
+       id="path116"
+       d="m 207.69659,45.113563 h -0.84428 v 0.279523 h 0.84428 v 0.844281 h 0.28522 v -0.844281 h 0.83858 v -0.279523 h -0.83858 V 44.26928 h -0.28522 z m 0,0"
+       style="fill:#231f20 icc-color(sRGB-IEC61966-2, 0.1, 0.13723755, 0.12156677, 0.12548828);fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.486792"
+       aria-label="+" />
+    <path
+       id="path117"
+       d="m 206.26329,48.058564 0.46779,2.795257 h 0.39363 l 1.40333,-2.795257 h -0.39931 l -0.91275,1.876816 -0.21679,0.467779 -0.0627,-0.467779 -0.28524,-1.876816 z m 0,0"
+       style="fill:#231f20 icc-color(sRGB-IEC61966-2, 0.1, 0.13723755, 0.12156677, 0.12548828);fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.486792"
+       aria-label="V" />
+    <path
+       id="path118"
+       d="m 209.96132,51.201805 c 0,0.359388 -0.21678,0.941256 -0.72449,0.941256 -0.29664,0 -0.52483,-0.154022 -0.52483,-0.576162 0,-0.490597 0.26241,-0.935557 0.72448,-0.935557 0.37652,0 0.52484,0.233889 0.52484,0.570463 z m 0.25099,-0.02852 c 0,-0.444961 -0.2681,-0.758712 -0.74159,-0.758712 -0.64462,0 -1.00972,0.553346 -1.00972,1.146624 0,0.53053 0.30235,0.798645 0.75301,0.798645 0.61611,0 0.9983,-0.547643 0.9983,-1.186557 z m 0,0"
+       style="fill:#231f20 icc-color(sRGB-IEC61966-2, 0.1, 0.13723755, 0.12156677, 0.12548828);fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.486792"
+       aria-label="O" />
+    <path
+       id="path125"
+       d="m 122.17883,46.842057 0.46776,2.795257 h 0.39363 l 1.40333,-2.795257 h -0.39931 l -0.91275,1.876818 -0.21678,0.467777 -0.0627,-0.467777 -0.28524,-1.876818 z m 0,0"
+       style="fill:#231f20 icc-color(sRGB-IEC61966-2, 0.1, 0.13723755, 0.12156677, 0.12548828);fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.486792"
+       aria-label="V" />
+    <path
+       id="path126"
+       d="m 124.32947,51.097693 h 0.37649 l 0.59328,-2.795257 h -0.37651 z m 0,0"
+       style="fill:#231f20 icc-color(sRGB-IEC61966-2, 0.1, 0.13723755, 0.12156677, 0.12548828);fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.486792"
+       aria-label="I" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:4.86793px;line-height:1;font-family:Serif;-inkscape-font-specification:'Serif Bold';text-align:center;text-anchor:middle;fill:#000000;stroke-width:0.413966;stroke-linecap:square;stroke-linejoin:bevel"
+       x="35.160503"
+       y="28.458067"
+       id="text2"><tspan
+         sodipodi:role="line"
+         id="tspan2"
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:4.86793px;font-family:Serif;-inkscape-font-specification:'Serif Bold';stroke-width:0.413966"
+         x="35.160503"
+         y="28.458067">Buck converter:</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:4.86793px;line-height:1;font-family:Serif;-inkscape-font-specification:'Serif Bold';text-align:start;text-anchor:start;fill:#000000;stroke-width:0.413966;stroke-linecap:square;stroke-linejoin:bevel"
+       x="122.07661"
+       y="28.458067"
+       id="text2-6"><tspan
+         sodipodi:role="line"
+         id="tspan2-7"
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:4.86793px;font-family:Serif;-inkscape-font-specification:'Serif Bold';text-align:start;text-anchor:start;stroke-width:0.413966"
+         x="122.07661"
+         y="28.458067">Boost converter:</tspan></text>
+  </g>
+</svg>

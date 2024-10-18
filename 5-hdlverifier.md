@@ -2,9 +2,9 @@
 
 Como complemento a HDL Coder, existe el add-on **HDL Verifier** para tomar el código HDL recién generado y generar un testbench para simular su comportamiento real a nivel de RTL.
 
-Si bien este paso es opcional, es altamente recomendable realizarlo para realizar una última verificación de que el sistema modelado funciona correctamente previo a su implementación real en la FPGA.
+Si bien este paso es opcional, es *altamente recomendable* llevarlo a cabo para realizar una última verificación de que el sistema modelado funciona correctamente, antes de su implementación real en la FPGA.
 
-> **Antes de comenzar**, se recomienda crear una nueva carpeta donde trabajar, moviendo todos los archivos `.sv` recién generados a dicha carpeta y abriéndola en el workspace de MATLAB (esto último es importante, ya que de otro modo HDL Verifier no funcionará correctamente). Para esta application note, se creará la carpeta `hdlv` dentro de la ruta principal en la que se ha estado trabajando hasta ahora.
+> **Antes de comenzar**, se recomienda crear una nueva carpeta donde trabajar, moviendo todos los archivos `.sv` recién generados a dicha carpeta y abriéndola en el workspace de MATLAB (**esto último es importante**, ya que de otro modo HDL Verifier no funcionará correctamente). Para esta application note, se creará la carpeta `hdlv` dentro de la ruta principal en la que se ha estado trabajando hasta ahora.
 
 ---
 

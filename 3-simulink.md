@@ -76,7 +76,7 @@ Este modelo se crea aparte del código HDL final, y de hecho HDL Coder permite c
 
 El flujo de trabajo es el siguiente:
 
-![alt text](image.png)
+![alt text](img/3-criticalpathflow.svg)
 
 HDL Coder tiene bases de datos de timing para ciertas plataformas por defecto, entre las cuales está incluída la familia `Xilinx Artix-7`, a la cual pertenece la FPGA de la BRAIn. Sin embargo, la base de datos incluida en HDL Coder es aquella del grado de velocidad `-1`, mientras que la FPGA de la BRAIn es de grado de velocidad `-2`. Esto no hace una gran diferencia, y de hecho, que HDL Coder tenga información sobre una familia de grado de velocidad ligeramente más lento juega a favor en cuanto a alcanzar los requisitos de timing del sistema.
 
@@ -107,8 +107,6 @@ Como se observa en la imagen anterior, en el caso del boost converter que se ha 
 
 > Para ver cómo arreglar los problemas de timing y camino crítico, referirse al siguiente enlace:<br/>
 > [**Optimizaciones de timing mediante pipelining**](anexo/timing.md)
-
-El buck converter no presenta problemas de timing si se procede como se ha explicado hasta ahora, por lo que se puede proceder normalmente.
 
 ---
 

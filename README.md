@@ -9,19 +9,21 @@
 
 ## Introducción
 
-La implementación de modelos de electrónica de potencia en FPGAs (*field-programmable gate arrays*) se ha vuelto cada vez más relevante en el dominio de sistemas embebidos y aplicaciones de control en tiempo real. Esta *application note* provee una guía comprensiva para implementar un *buck* y un *boost converter*, sistemas fundamentales de electrónica de potencia, en la plataforma de control en tiempo real **BRAIn del AC3E**, utilizando herramientas de **MATLAB** y **Simulink**. 
+La simulación *hardware-in-the-loop*, y la implementación de modelos de electrónica de potencia en FPGAs (*field-programmable gate arrays*) se ha vuelto cada vez más relevante en el dominio de sistemas embebidos y aplicaciones de control en tiempo real. Esta *application note* provee una guía comprensiva para implementar el modelo de un *buck* y un *boost converter*, sistemas fundamentales de electrónica de potencia, en la plataforma de control en tiempo real **BRAIn del AC3E**, utilizando herramientas de **MATLAB** y **Simulink**. 
 
 <!-- Sin embargo, el proceso de modelar estos sistemas análogos en el dominio digital está poco explorado y las herramientas existentes aún son relativamente nuevas y complicadas de usar, por lo que usuarios suelen tener que recurrir a realizar el proceso completo de forma manual (determinar las ecuaciones, discretizar, codificar, etc), proceso que se complejiza y ralentiza bastante mientras más grande es el sistema. -->
 
 La plataforma BRAIn es una tarjeta de procesamiento de señales en tiempo real que integra un sistema de cómputo dual DSP + FPGA, y el modelo de FPGA que se encuentra en ésta es la **Artix XC7A35T**; dado que ésta es de gama baja, la *application note* se enfoca en optimizar el diseño en favor del rendimiento en lugar de precisión numérica.
 
-A lo largo del documento, se describe el proceso desde el modelado del circuito, utilizando **Simscape** de Simulink, hasta la conversión del diseño en código HDL, su verificación, y finalmente su integración en BRAIn. Al seguir estos pasos, ingenieros y desarrolladores serán capaces de implementar modelos de electrónica de potencia tanto en BRAIn como en otras plataformas o FPGAs.
+A lo largo del documento, se describe el proceso desde el modelado del circuito, utilizando **Simscape** de Simulink, hasta la conversión del diseño en código HDL, su verificación, y finalmente su integración en BRAIn, utilizando **Vivado** de AMD. Al seguir estos pasos, ingenieros y desarrolladores serán capaces de implementar modelos de electrónica de potencia tanto en BRAIn como en otras plataformas o FPGAs.
+
+![alt text](brain.png)
 
 > \<imagen del sistema electrónico?\> \<foto del sistema real como "resultado final"?\>
 
-## Antecedentes?
+<!-- ## Antecedentes?
 
-> discutir la importancia de power elo, hablar de brain, desafíos de implementar power elo en fpgas? yo creo que algo así sería mejor en la memoria misma.
+> discutir la importancia de power elo, hablar de brain, desafíos de implementar power elo en fpgas? yo creo que algo así sería mejor en la memoria misma. -->
 
 ## Contexto y Vista General del Sistema
 
@@ -33,20 +35,20 @@ A lo largo del documento, se describe el proceso desde el modelado del circuito,
     - HDL Coder
     - HDL Verifier
 - Xilinx Vivado
-- Vitis?
 
 ### Diagrama de BRAIn
 
 El siguiente diagrama muestra el sistema BRAIn. La FPGA presente en la tarjeta, encerrada en el recuadro rojo, es la **Artix XC7A35T**, y es en ésta donde se implementará el sistema.
 
-![diagrama de BRAIn](https://bitbucket.org/ac3edesarrollo/dc-hdlcoder_brain-hil/raw/ddfbf133d93063270c9c4a1f1f49811583dcbd70/img/image.png)
+![diagrama de BRAIn](https://bitbucket.org/ac3edesarrollo/dc-hdlcoder_brain-hil/raw/10733e439bbd480a59d512ff3a0e3ef80968c4a6/img/image.png)
 
 ### Circuitos Buck/Boost Converter
 
-Estos serán los sistemas de electrónica de potencia cuya implementación será detallada en este documento.<br/>
-\**detalles de los circuitos y lo que hacen ig*\*
+Estos son los sistemas de electrónica de potencia cuyos modelos se implementarán en este documento.<br/>
 
 ![Boost y buck converter](https://bitbucket.org/ac3edesarrollo/dc-hdlcoder_brain-hil/raw/ddfbf133d93063270c9c4a1f1f49811583dcbd70/img/image-1.png)
+
+Ambos convertidores son un ejemplo de fuentes conmutadas dc-dc, controladas por PWM, y son esenciales para varios sistemas de potencia gracias a su capacidad de aumentar o disminuir el voltaje de la entrada con un alto grado de eficiencia.
 
 ### Workflow
 
@@ -58,8 +60,6 @@ El siguiente diagrama muestra el flujo de trabajo general del proceso de generac
 1. El modelo *Simulink* es procesado por la herramienta *HDL Coder*, el cual genera código HDL en el lenguaje escogido por el usuario (Verilog, SystemVerilog, VHDL).
 1. Opcionalmente, se puede generar un nuevo modelo de verificación al procesar el código HDL recién generado a través de la herramienta *HDL Verifier*.
 1. Finalmente, el código generado es implementado en la FPGA mediante Vivado.
-
-<!-- ![Workflow de generación de código](https://bitbucket.org/ac3edesarrollo/dc-hdlcoder_brain-hil/raw/ddfbf133d93063270c9c4a1f1f49811583dcbd70/img/image-2.png) -->
 
 ![Workflow de generación de código](https://bitbucket.org/ac3edesarrollo/dc-hdlcoder_brain-hil/raw/10733e439bbd480a59d512ff3a0e3ef80968c4a6/img/4-simscapeworkflow-DEGROUPED.svg)
 

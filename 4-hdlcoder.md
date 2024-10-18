@@ -23,12 +23,14 @@ Existe una sección del reporte que sí se recomienda que se revise, y es la sec
 
 ![Reporte de interfaz de código](https://bitbucket.org/ac3edesarrollo/dc-hdlcoder_brain-hil/raw/ddfbf133d93063270c9c4a1f1f49811583dcbd70/img/4-codeint.png)
 
-Esta sección muestra el tipo de dato de cada puerto del código HDL generado. Como trabajamos con punto fijo de 32-bits, se sabe que cada puerto definido por el usuario será de ese tipo; sin embargo, la información relevante aquí es la posición de la coma decimal y también si el tipo de dato es con o sin signo. Esto no se puede configurar por el usuario, ya que SSC-HDL es quien determina automáticamente esto dependiendo de los valores que tomen los puertos al momento de realizar su simulación interna, y por esta razón es que es necesario revisar esta sección para saber exactamente qué tipo de dato de punto fijo le corresponde a cada puerto.
+Esta sección muestra el tipo de dato de cada puerto del código HDL generado. Recordar que, como fue mencionado en la **Consideración importante #3** (sección 2), SSC-HDL determina automáticamente tanto la resolución de los puertos de entrada/salida como la posición del punto decimal, junto con su asignación (con o sin signo).
 
-Típicamente SSC-HDL asigna el mismo tipo de dato a las entradas/salidas. En el caso del boost converter:
+En el caso del boost converter:
 
 - **Pulse/Vin:** Ambos puertos son de tipo punto fijo sin signo, con 5 bits para la parte entera y 27 bits para la parte decimal. Esto es porque *Vin* toma el valor **24**, el cual requiere 5 bits para ser representado como entero (`d24 = b11000`).
-- **Iind/Vdiode/Vout:** Estos puertos son de tipo punto fijo con signo, con 7 bits para la parte entera y 25 bits para la parte decimal. La resolución de la parte entera es debido a que *Vout* puede llegar hasta el valor 48, el cual requiere 6 bits (`d48 = b110000`), y a que *Vdiode* toma valores negativos, utilizando un bit adicional para representar el signo en complemento a dos.
+- **Iind/Vdiode/Vout:** Estos puertos son de tipo punto fijo con signo, con 7 bits para la parte entera y 25 bits para la parte decimal. La resolución de la parte entera es debido a que *Vout* puede llegar hasta el valor 48, el cual requiere 6 bits (`d48 = b110000`), y a que *Vdiode* toma valores negativos, lo que requiere 1 bit adicional para representar el signo en complemento a dos.
+
+Si existen discrepancias entre lo que muestra este reporte y lo que se esperaba para los datos de tipo real, se debe volver a los pasos anteriores para arreglar esto (secciones 1 y 2).
 
 ## Código HDL Resultante
 

@@ -33,11 +33,12 @@ Los parámetros que se implementarán para cada sistema son los siguientes:
 
 ## Creación de sistema en Simscape
 
-Simscape se utiliza similar tanto a Simulink como a otras herramientas de simulación de circuitos como LTSpice. Con el botón de Library Browser, se puede acceder a los componentes eléctricos de Simscape yendo a `Simscape > Foundation Library > Electrical`. Usando la topología del boost converter anterior, se puede armar el circuito:
+Simscape se utiliza similar tanto a Simulink como a otras herramientas de simulación de circuitos (como LTSpice). Con el botón de Library Browser, se puede acceder a los componentes eléctricos de Simscape accediendo a `Simscape > Foundation Library > Electrical`. Usando la topología del boost converter anterior, se puede armar el circuito:
 
 ![boost converter 1](https://bitbucket.org/ac3edesarrollo/dc-hdlcoder_brain-hil/raw/ddfbf133d93063270c9c4a1f1f49811583dcbd70/img/1-boost1.png)
 
-> Notar que para los sistemas de Simscape es necesario conectar el bloque **Solver Configuration**. Este bloque define configuraciones de solver para la simulación, y se describirá en más detalle en breve. No importa en qué parte del circuito se conecte.
+> Notar que para los sistemas de Simscape es necesario conectar el bloque **Solver Configuration**. Este bloque define configuraciones de solver para la simulación, y se describirá en más detalle en breve. No importa en qué parte del circuito se conecte.</br>
+> **No olvidar colocar el símbolo de tierra.** (Se encuentra bajo el nombre de "Electrical Reference")
 
 El switch depende de una señal externa para controlar su conmutación, y de momento no está conectado a nada. Simscape permite conectar bloques de Simulink al sistema mediante el bloque **Simulink-PS Converter**, y con esto se puede aprovechar el típico bloque de **Pulse Generator** para controlar el switch:
 
@@ -56,7 +57,11 @@ Si se ejecuta la simulación por 0.002 segundos, se puede observar el voltaje de
 
 El sistema convierte 24V a 48V de la forma esperada.
 
-Sin embargo, de momento solo se tiene como "entrada" al sistema el generador de pulsos que controla el switch; además, solo se está observando el voltaje de la carga, y típicamente también es de interés el observar el voltaje en el diodo y la corriente del inductor. Para efectos de generación de código HDL, **lo que determina las entradas y salidas del sistema son los bloques *Simulink-PS* y *PS-Simulink*,** y si se desean observar voltajes y corrientes, hay que hacer uso de los bloques de **Voltage Sensor y Current Sensor**. Se puede además controlar externamente el voltaje de alimentación utilizando una fuente de voltaje controlada. Por ende, el sistema termina viéndose de la siguiente manera:
+Sin embargo, de momento solo se tiene como "entrada" al sistema el generador de pulsos que controla el switch; además, solo se está observando el voltaje de la carga, y típicamente también es de interés el observar el voltaje en el diodo y la corriente del inductor.
+
+Para efectos de generación de código HDL, **lo que determina las entradas y salidas del sistema son los bloques *Simulink-PS* y *PS-Simulink*,** y si se desean observar voltajes y corrientes, hay que hacer uso de los bloques de **Voltage Sensor y Current Sensor**. Se puede además controlar externamente el voltaje de alimentación utilizando una fuente de voltaje controlada.
+
+Por ende, el sistema termina viéndose de la siguiente manera:
 
 ![Boost converter completo en Simscape](https://bitbucket.org/ac3edesarrollo/dc-hdlcoder_brain-hil/raw/ddfbf133d93063270c9c4a1f1f49811583dcbd70/img/1-boost-complete.png)
 
@@ -65,10 +70,10 @@ Ejecutando nuevamente la simulación:
 ![Simulación del boost converter completo](https://bitbucket.org/ac3edesarrollo/dc-hdlcoder_brain-hil/raw/ddfbf133d93063270c9c4a1f1f49811583dcbd70/img/1-sim2.png)
 
 > **Nota 1:**<br/>
-> En la generación de código, los puertos de entrada y salida al sistema tendrán el mismo nombre que los bloques PS<->Simulink en el circuito de Simscape, por lo que se recomienda renombrar estas instancias con nombres descriptivos como se hizo en el diagrama anterior.
+> En la generación de código con HDL Coder, los puertos de entrada y salida al sistema tendrán el mismo nombre que los bloques PS<->Simulink en el circuito de Simscape, por lo que se recomienda renombrar estas instancias con nombres descriptivos como se hizo en el diagrama anterior.
 > 
 > **Nota 2:**<br/>
-> Para señales periódicas como lo es el tren de pulsos que controla el switch, es necesario insertar el bloque "Rate Transition" para evitar problemas de compatibilidad por trabajar con señales operando en distintos modos (en este caso, modo "contínuo"). El bloque debería colocarse de la siguiente manera:\
+> Para señales periódicas como el tren de pulsos que controla el switch, es necesario insertar el bloque "Rate Transition" para evitar problemas de compatibilidad por trabajar con señales operando en distintos modos (en este caso, modo "contínuo"). El bloque se debe colocar de la siguiente manera:</br>
 > ![Bloque Rate Transition](https://bitbucket.org/ac3edesarrollo/dc-hdlcoder_brain-hil/raw/ddfbf133d93063270c9c4a1f1f49811583dcbd70/img/1-rate.png)
 > 
 > No olvidar volver a ejecutar la simulación para asegurarse de que no haya cambiado el comportamiento del sistema.
@@ -77,7 +82,7 @@ Con esto, el circuito se confirma operando de manera correcta.
 
 ## Bloque de Solver Configuration
 
-Como se mencionó anteriormente, el bloque de Solver Configuration es necesario para la ejecución del sistema Simscape. Los parámetros que tiene por defecto son suficientes para hacer que se pueda ejecutar de forma contínua con el típico propósito de una simulación corriente. Sin embargo, para la generación de código HDL es importante ajustar algunos parámetros de modo que sea compatible con la herramienta HDL Coder.
+Como se mencionó anteriormente, el bloque de Solver Configuration es necesario para la ejecución del sistema Simscape. Los parámetros que tiene por defecto son suficientes para hacer que se pueda ejecutar de forma contínua, como una simulación típica de Simulink. Sin embargo, para la generación de código HDL es importante ajustar algunos parámetros de modo que sea compatible con la herramienta HDL Coder.
 
 ![Ventana de Solver Configuration](https://bitbucket.org/ac3edesarrollo/dc-hdlcoder_brain-hil/raw/ddfbf133d93063270c9c4a1f1f49811583dcbd70/img/1-solver.png)
 
